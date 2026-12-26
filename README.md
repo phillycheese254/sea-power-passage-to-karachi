@@ -1,4 +1,4 @@
-# Red Sea 1985
+# Passage to Karachi
 
 A Task Force Mode campaign for [Sea Power: Naval Combat in the Missile Age](https://store.steampowered.com/app/1286220/).
 
@@ -12,8 +12,8 @@ In the autumn of 1985 a small American task force covers secret arms ships on th
 ## Installation
 
 1. Download this repository (Code, then Download ZIP) and unpack it.
-2. Copy the `RedSea1985` folder into `Sea Power\Sea Power_Data\StreamingAssets`.
-3. Turn on Red Sea 1985 in the game's mod manager.
+2. Copy the `PassageToKarachi` folder into `Sea Power\Sea Power_Data\StreamingAssets`.
+3. Turn on Passage to Karachi in the game's mod manager.
 4. Start the campaign from the campaign list.
 
 After an update, start a new campaign. Saves from an older version may not work.
