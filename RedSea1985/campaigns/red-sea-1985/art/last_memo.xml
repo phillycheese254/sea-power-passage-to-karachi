@@ -1,0 +1,200 @@
+<ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Border HorizontalAlignment="Center" VerticalAlignment="Center" Width="900" TextElement.FontFamily="Courier New" TextElement.Foreground="Black" TextElement.FontSize="16" Padding="45">
+<Border.Background><ImageBrush ImageSource="{Binding Assets[bkg_paper]}" Stretch="UniformToFill"/></Border.Background>
+<StackPanel Orientation="Vertical">
+<TextBlock Text="TOP SECRET" FontFamily="Arial" FontSize="26" Foreground="#A3261F" HorizontalAlignment="Center" FontWeight="Bold" Margin="0,0,0,8"/>
+<TextBlock Text="The Director of Central Intelligence" FontFamily="Times New Roman" FontSize="21" Foreground="#1D2C4C" HorizontalAlignment="Center"/>
+<TextBlock Text="Washington, D.C. 20505" FontFamily="Times New Roman" FontSize="14" Foreground="#1D2C4C" HorizontalAlignment="Center" Margin="0,0,0,18"/>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14" HorizontalAlignment="Right">25 November 1985</TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="MEMORANDUM FOR:  Assistant to the President"/><LineBreak/><Run Text="                 for National Security Affairs"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14">SUBJECT:         Status of the Afghan Program</TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="1. "/><Run Text="Purpose" TextDecorations="Underline"/><Run Text=": "/><Run Text="This memorandum reviews the program since your approval of 13 June and Soviet behavior since the engagement of 3 November. Our recommendation is in paragraph 7."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. "/><Run Text="Arabian Sea" TextDecorations="Underline"/><Run Text=": "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="Soviet ships remain on station east of Socotra and have stopped six merchant vessels since 3 November. None was carrying arms. There has been no second attempt to pass a ship through under escort, and Moscow probably has concluded that there will not be one."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_BrokeOff].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_BrokeOff].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The Soviet cruisers withdrew after losing at least one major warship on 3 November. Destroyers from the base in the Dahlak Islands took their place within a week and have stopped four merchant vessels. None was carrying arms. There has been no second attempt to pass a ship through under escort, and Moscow probably has concluded that there will not be one."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Soviet searches of merchant shipping ended on 3 November and have not been resumed. The surviving cruisers left the area within two days and are returning to Vladivostok. We have no indication that Moscow intends to replace them, although Soviet submarines probably will continue to operate near the route."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The Soviets have had no major surface combatant in the Arabian Sea since 3 November. We estimate that they lost more than 1,000 men. The Soviet public has been told only that there was an accident. The Pacific Fleet remains at an increased state of readiness, which we believe is a precaution."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Both sides have observed the understanding of 5 November, under which their warships remain at least 50 miles apart. Soviet searches of merchant shipping have stopped. The understanding was oral, and the Soviets probably would set it aside if they detected a large increase in deliveries."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Soviet ships remain on station east of Socotra and have stopped six merchant vessels since the loss of the Constance. American owners have been unwilling to send ships to Karachi since then, and we doubt that a government guarantee would change this."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_BrokeOff].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_BrokeOff].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The Soviet cruisers withdrew after losing at least one major warship on 3 November, but destroyers from the base in the Dahlak Islands took their place within a week and have stopped four merchant vessels. American owners have been unwilling to send ships to Karachi since the loss of the Constance, and we doubt that a government guarantee would change this."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Soviet ships remain on station east of Socotra and have stopped six merchant vessels since 3 November. The Department of Defense advises that a force able to challenge them could not be assembled before January. We believe that Moscow did not expect a success on this scale and has not decided what use to make of it."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_BrokeOff].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_BrokeOff].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The Soviets lost at least one major warship on 3 November and withdrew their cruisers. Destroyers from the base in the Dahlak Islands took their place within a week and have stopped four merchant vessels. The Department of Defense advises that a force able to challenge them could not be assembled before January. We believe that Moscow considers its own losses acceptable in view of the result."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value=" "/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_FiredFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_FiredFirst].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The Soviets have informed a number of governments that US ships fired first on 3 November. We believe that this is correct and advise against denying it."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_FrunzeSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_FrunzeSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Bool}" Value="False"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The Frunze was among the ships sunk. Moscow has not announced her loss."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_FrunzeSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_FrunzeSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Bool}" Value="False"/>
+<Condition Binding="{Binding CampaignVariables[M7_FiredFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_FiredFirst].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The Frunze was among the ships sunk. Moscow has not announced her loss. The Soviets have informed a number of governments that US ships fired first on 3 November. We believe that this is correct and advise against denying it."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. "/><Run Text="Geneva" TextDecorations="Underline"/><Run Text=": "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="The Soviets did not raise the searches. When our delegation did so, it was told that they would continue as long as arms were being supplied to the resistance. We detected no interest in a compromise."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The Soviets avoided the subject of 3 November. They repeated in private that a withdrawal from Afghanistan would depend on an end to outside aid, but did not make this a condition for further meetings. We believe that Gorbachev attaches greater importance to arms control."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The Soviet leadership apparently considered canceling the meeting and decided against it by about 10 November. In private, the Soviets asked for compensation for the families of their dead. The request was refused, and they have not made it public. We expect them to raise it again."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Neither delegation raised the events of 3 November in formal session. The foreign ministers reviewed the understanding privately and left it unchanged, at Soviet request without a public statement."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The Soviets expressed regret for the loss of the Constance but maintained that the escorting warships were responsible. They were unwilling to discuss an end to the searches."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The Soviets returned the survivors recovered by their ships before the meeting opened and made little public use of them. They were unwilling to discuss an end to the searches, and appear to regard the question as settled."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="4. "/><Run Text="Deliveries" TextDecorations="Underline"/><Run Text=": "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="Sea shipments are suspended. Air deliveries amount to less than one-tenth of the quantities approved in June and probably cannot be increased without attracting attention. Ammunition shortages will continue to limit resistance operations in the eastern provinces through the winter."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Sea shipments have resumed. The first vessel since October arrived in Karachi on 22 November without incident. Barring further interference, the quantities approved in June should be in Pakistan by the end of February. Ammunition shortages in the eastern provinces probably will ease early next year."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Sea shipments have resumed. The first vessel since October arrived in Karachi on 18 November without incident. Barring further interference, the quantities approved in June should be in Pakistan by the end of January. Ammunition shortages in the eastern provinces are already easing."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Sea shipments will resume in December at one vessel a month, in order not to endanger the understanding. At this rate the quantities approved in June will not be in Pakistan before next summer, and ammunition probably will remain short in the eastern provinces until spring."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Sea shipments are suspended, and we have found no owner willing to accept the cargo. Air deliveries amount to less than one-tenth of the quantities approved in June and probably cannot be increased without attracting attention. Ammunition shortages will continue to limit resistance operations in the eastern provinces through the winter."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Sea shipments are suspended, and we do not foresee conditions under which they could resume. Air deliveries amount to less than one-tenth of the quantities approved in June and probably cannot be increased without attracting attention. The resistance probably will have to give up some of its positions in the eastern provinces this winter."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="5. "/><Run Text="Pakistan" TextDecorations="Underline"/><Run Text=": "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="On 16 November Pakistan obtained the two Soviet airmen captured in May from the resistance and turned them over to the Soviet Embassy. Soviet air strikes on the camps have since stopped. President Zia has informed our Ambassador that he intends to explore an accommodation with Moscow. Three camps near the border have been closed on his orders, and the arms held back since June have not been released."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="President Zia has released the arms held back since June. At his urging, the resistance party holding the two Soviet airmen captured in May transferred them to the International Committee of the Red Cross on 14 November. They have been interned in Switzerland. No Soviet air strike inside Pakistan has been reported since then."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="President Zia has released the arms held back since June. He has been unable to obtain the two Soviet airmen captured in May from the resistance party holding them, whose leaders have increased their demands since 3 November. Soviet air strikes on the camps continue at about the rate of last summer."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="President Zia has released about half of the arms held back since June. At his urging, the resistance party holding the two Soviet airmen captured in May transferred them to the International Committee of the Red Cross on 14 November. They have been interned in Switzerland. Soviet air strikes on the camps are less frequent but have not ended."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="On 16 November Pakistan obtained the two Soviet airmen captured in May from the resistance and turned them over to the Soviet Embassy. Soviet air strikes on the camps have since stopped. President Zia has informed our Ambassador that he intends to explore an accommodation with Moscow. Three camps near the border have been closed on his orders, and the arms held back since June have not been released."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="On 9 November Pakistan obtained the two Soviet airmen captured in May from the resistance and turned them over to the Soviet Embassy. All camps within 20 miles of the border have been closed. President Zia has informed our Ambassador that he no longer considers US assurances sufficient, and we believe that he is seeking terms with Moscow."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="6. "/><Run Text="Disclosure" TextDecorations="Underline"/><Run Text=": "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="The losses at sea have not been publicly linked to the program. Press inquiries continue to be answered with the statement that the cargoes were machine parts."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_AtAden].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_AtAden].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Soviet photographs of the captured cargo have been widely published. The intelligence committees of both houses have asked who authorized the shipments. We have offered to testify in closed session."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M5_Captured].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Captured].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Soviet photographs of the captured cargo have been widely published. The intelligence committees of both houses have asked who authorized the shipments. We have offered to testify in closed session."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value=" "/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_CrewLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CrewLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The US airman captured in Afghanistan in October was released on 20 November and is under medical care in West Germany."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="Soviet television has shown diving equipment and a length of cable reportedly recovered near Vladivostok. The Department of Defense has declined to comment."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_CrewLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CrewLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="The US airman captured in Afghanistan in October was released on 20 November and is under medical care in West Germany. Soviet television has shown diving equipment and a length of cable reportedly recovered near Vladivostok. The Department of Defense has declined to comment."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="7. "/><Run Text="Recommendation" TextDecorations="Underline"/><Run Text=": "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="That sea shipments remain suspended while other routes are examined, and that funds not yet spent be reserved for the program."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="That you approve continuation of the program at its present level through FY 1986."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="That you approve continuation of the program at its present level through FY 1986, and that remaining deliveries be completed before Moscow is able to interfere again."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="That you approve continuation of the program through FY 1986, with sea shipments held to one vessel a month until the understanding has been tested."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="That sea shipments remain suspended while other routes are examined, and that funds not yet spent be reserved for the program."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="That sea shipments be terminated and that the program be reviewed by all agencies concerned before further funds are committed."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,34,0,14" HorizontalAlignment="Right">Director of Central Intelligence</TextBlock>
+<TextBlock Text="TOP SECRET" FontFamily="Arial" FontSize="26" Foreground="#A3261F" HorizontalAlignment="Center" FontWeight="Bold" Margin="0,4,0,0"/>
+</StackPanel></Border></ScrollViewer>

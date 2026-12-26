@@ -1,0 +1,131 @@
+<ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Border HorizontalAlignment="Center" VerticalAlignment="Center" Width="900" TextElement.FontFamily="Courier New" TextElement.Foreground="Black" TextElement.FontSize="16" Padding="45">
+<Border.Background><ImageBrush ImageSource="{Binding Assets[bkg_paper]}" Stretch="UniformToFill"/></Border.Background>
+<StackPanel Orientation="Vertical">
+<TextBlock Text="NAVAL MESSAGE" FontFamily="Arial Narrow Bold" FontSize="26" FontWeight="Bold"/>
+<Rectangle HorizontalAlignment="Stretch" Height="1" Fill="Black" Margin="0,4,0,12"/>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="P 301400Z SEP 85"/><LineBreak/><Run Text="FM   COMIDEASTFOR"/><LineBreak/><Run Text="TO   CTG 109.4"/><LineBreak/><Run Text="INFO JCS WASHINGTON DC"/><LineBreak/><Run Text="     USCINCCENT MACDILL AFB FL"/><LineBreak/><Run Text="BT"/><LineBreak/><Run Text="SECRET"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: MV KALLIOPE M. (S)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 280755Z SEP 85"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="1. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="THIS COMMAND HOLDS NO REPORT ON PRESENT LOCATION OR CONDITION OF KALLIOPE M. REQUEST ANY INFORMATION HELD BY YOUR UNITS."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_KalliopeSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KalliopeSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KALLIOPE M. SANK 28 SEP PRIOR TO REACHING DJIBOUTI. LOSS IS CONFIRMED AS DUE TO TORPEDO ATTACK BY SUBMARINE. OWNERS AND PRESS ATTRIBUTE LOSS TO MINE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_KalliopeSaved].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KalliopeSaved].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KALLIOPE M. ARRIVED DJIBOUTI 28 SEP UNDER TOW AND IS BERTHED IN FRENCH NAVAL DOCKYARD. INSPECTION OF HULL BY FRENCH NAVY INDICATES DAMAGE TO STERN WAS CAUSED BY TORPEDO VICE MINE. ARRANGEMENTS ARE BEING MADE TO FORWARD CARGO IN ANOTHER SHIP."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (S) FOLLOWING PUBLIC AFFAIRS GUIDANCE PERTAINS:"/><LineBreak/><Run Text="A. NO RELEASES WILL BE MADE BY UNITS OF CTG 109.4. ALL QUERIES WILL BE REFERRED TO ASD(PA)."/><LineBreak/><Run Text="B. STATEMENTS BY OWNERS ATTRIBUTING EXPLOSION TO A MINE WILL NOT BE DISPUTED."/><LineBreak/><Run Text="C. PERSONNEL WILL BE CAUTIONED TO REFRAIN FROM ANY DISCUSSION OF SUBMARINES WHILE ASHORE AT DJIBOUTI."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO SOVIET REACTION TO EVENTS OF 28 SEP HAS BEEN NOTED."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_FiredEarly].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FiredEarly].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SOVIET GOVERNMENT HAS DELIVERED PROTEST THROUGH AMEMBASSY MOSCOW CONCERNING ATTACK BY YOUR FORCES ON A SUBMARINE. YOU FIRED BEFORE ANY FURTHER ATTACK HAD BEEN MADE, CONTRARY TO PARA 5 OF REF. HIGHER AUTHORITY HAS DIRECTED THAT NO ADDITIONAL UNITS BE ASSIGNED AT THIS TIME. ENSURE ALL COMMANDING OFFICERS UNDERSTAND RULES OF ENGAGEMENT CONTAINED IN REF. ANTICIPATE TORPEDO BOATS AT ADEN WILL ATTACK YOUR UNITS WITHOUT WARNING."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="4. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO SUBMARINE IS PRESENTLY HELD IN THE GULF."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO WHICH WAS IN VICINITY OF KALLIOPE M. HAS NOT RETURNED TO ADEN AND IS PRESUMED STILL OPERATING IN THE GULF."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Withdrew].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Withdrew].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO HELD BY YOUR UNITS WITHDREW TO THE EAST. SHE HAS NOT RETURNED TO ADEN AND IS PRESUMED STILL OPERATING IN THE GULF."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO ATTACKED BY YOUR FORCES 28 SEP IS EVALUATED AS SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO WHICH WAS IN VICINITY OF KALLIOPE M. HAS NOT RETURNED TO ADEN AND IS PRESUMED STILL OPERATING IN THE GULF. INTELLIGENCE INDICATES ONE FOXTROT WAS ALSO IN THE AREA 28 SEP. HER PRESENT POSITION IS NOT KNOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotWithdrew].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotWithdrew].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO WHICH WAS IN VICINITY OF KALLIOPE M. HAS NOT RETURNED TO ADEN AND IS PRESUMED STILL OPERATING IN THE GULF. FOXTROT HELD BY YOUR UNITS THE SAME DAY LEFT THE AREA. HER PRESENT POSITION IS NOT KNOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Bool}" Value="False"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO WHICH WAS IN VICINITY OF KALLIOPE M. HAS NOT RETURNED TO ADEN AND IS PRESUMED STILL OPERATING IN THE GULF. FOXTROT ATTACKED THE SAME DAY IS EVALUATED AS SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Withdrew].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Withdrew].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO HELD BY YOUR UNITS WITHDREW TO THE EAST. SHE HAS NOT RETURNED TO ADEN AND IS PRESUMED STILL OPERATING IN THE GULF. INTELLIGENCE INDICATES ONE FOXTROT WAS ALSO IN THE AREA 28 SEP. HER PRESENT POSITION IS NOT KNOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Withdrew].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Withdrew].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotWithdrew].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotWithdrew].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO HELD BY YOUR UNITS WITHDREW TO THE EAST. SHE HAS NOT RETURNED TO ADEN AND IS PRESUMED STILL OPERATING IN THE GULF. FOXTROT HELD BY YOUR UNITS THE SAME DAY LEFT THE AREA. HER PRESENT POSITION IS NOT KNOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Withdrew].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Withdrew].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Bool}" Value="False"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO HELD BY YOUR UNITS WITHDREW TO THE EAST. SHE HAS NOT RETURNED TO ADEN AND IS PRESUMED STILL OPERATING IN THE GULF. FOXTROT ATTACKED THE SAME DAY IS EVALUATED AS SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO ATTACKED BY YOUR FORCES 28 SEP IS EVALUATED AS SUNK. INTELLIGENCE INDICATES ONE FOXTROT WAS ALSO IN THE AREA 28 SEP. HER PRESENT POSITION IS NOT KNOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotWithdrew].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotWithdrew].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO ATTACKED BY YOUR FORCES 28 SEP IS EVALUATED AS SUNK. FOXTROT HELD BY YOUR UNITS THE SAME DAY LEFT THE AREA. HER PRESENT POSITION IS NOT KNOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Kilo].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_Foxtrot].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Bool}" Value="False"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KILO ATTACKED BY YOUR FORCES 28 SEP IS EVALUATED AS SUNK. FOXTROT ATTACKED THE SAME DAY IS EVALUATED AS SUNK."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="5. (S) RECONNAISSANCE FLIGHT 29 SEP PHOTOGRAPHED MINES ON PIER AT ADEN ALONGSIDE THREE FISHING TRAWLERS. IT IS NOT KNOWN WHEN THEY WILL SAIL. NO MINES HAVE BEEN LOCATED IN THE GULF TO DATE. MINES ARE BELIEVED INTENDED TO SUBSTANTIATE REPORTS THAT HALCYON TRADER AND KALLIOPE M. WERE MINED."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="6. (S) FOR CTG 109.4:"/><LineBreak/><Run Text="A. REFUEL AT DJIBOUTI AND REMAIN AT ONE HOUR NOTICE FOR SEA. REPAIRS WHICH WOULD PREVENT UNITS FROM MEETING THIS NOTICE WILL BE DEFERRED."/><LineBreak/><Run Text="B. AMMUNITION AND REPLACEMENT HELICOPTERS ARE BEING AIRLIFTED TO BERBERA, SOMALIA, BUT WILL NOT ARRIVE PRIOR TO 5 OCT. EXPENDITURES AND LOSSES OF 28 SEP CANNOT BE REPLACED BEFORE THAT DATE."/><LineBreak/><Run Text="C. BE PREPARED WHEN DIRECTED TO PREVENT MINING OF SHIPPING ROUTE SOUTH OF ADEN, WHICH IS REQUIRED FOR NEXT SHIP CONCERNED, DUE OFF ADEN ABOUT 9 OCT."/><LineBreak/><Run Text="D. REPORT READINESS OF ALL UNITS PRIOR 011200Z OCT."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>
+</StackPanel></Border></ScrollViewer>

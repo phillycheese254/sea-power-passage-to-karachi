@@ -1,0 +1,225 @@
+<ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Border HorizontalAlignment="Center" VerticalAlignment="Center" Width="900" TextElement.FontFamily="Courier New" TextElement.Foreground="Black" TextElement.FontSize="16" Padding="45">
+<Border.Background><ImageBrush ImageSource="{Binding Assets[bkg_paper]}" Stretch="UniformToFill"/></Border.Background>
+<StackPanel Orientation="Vertical">
+<TextBlock Text="NAVAL MESSAGE" FontFamily="Arial Narrow Bold" FontSize="26" FontWeight="Bold"/>
+<Rectangle HorizontalAlignment="Stretch" Height="1" Fill="Black" Margin="0,4,0,12"/>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="O 100800Z OCT 85"/><LineBreak/><Run Text="FM   COMIDEASTFOR"/><LineBreak/><Run Text="TO   CTG 109.4"/><LineBreak/><Run Text="INFO JCS WASHINGTON DC"/><LineBreak/><Run Text="     USCINCCENT MACDILL AFB FL"/><LineBreak/><Run Text="BT"/><LineBreak/><Run Text="SECRET"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: MV SEA VENTURE (S)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 091000Z OCT 85 WHICH DIRECTS RECOVERY OF SEA VENTURE"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="1. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="THIS COMMAND HAS NO CONFIRMED REPORT OF PRESENT POSITION OR CONDITION OF SEA VENTURE."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_Recovered].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_Recovered].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="RECOVERY OF SEA VENTURE 9 OCT IS CONFIRMED. CREW OF ELEVEN IS SAFE AND CARGO HAD NOT BEEN OPENED. MOSCOW HAS ANNOUNCED THAT SHE WAS RELEASED FOLLOWING AN INSPECTION OF HER PAPERS. THIS WILL NOT BE CONTRADICTED IN REPLY TO PRESS QUERIES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_Sunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_Sunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SEA VENTURE SANK 9 OCT WITH HER CARGO. SEARCH FOR HER CREW OF ELEVEN IS CONTINUING. CAUSE OF LOSS HAS NOT BEEN ESTABLISHED. MOSCOW HAS ANNOUNCED THAT SHE WAS SUNK BY U.S. WARSHIPS. ALL LOGS AND RADAR PLOTS WILL BE PRESERVED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_AtAden].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_AtAden].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SEA VENTURE ENTERED SOUTH YEMEN TERRITORIAL WATERS EVENING OF 9 OCT AND IS NOW ALONGSIDE AT ADEN. HER CARGO WAS EXHIBITED TO PRESS LAST NIGHT AND PHOTOGRAPHS HAVE BEEN DISTRIBUTED BY TASS. CREW OF ELEVEN IS BEING HELD ASHORE. DEPARTMENT OF STATE HAS REQUESTED THEIR RELEASE THROUGH BRITISH EMBASSY AT ADEN."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO EXCHANGE OF FIRE BETWEEN YOUR UNITS AND ESCORTS HAS BEEN REPORTED."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_AtAden].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_AtAden].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="YOUR REPORTS INDICATE THAT NO ATTEMPT TO BOARD HER WAS MADE AND THAT AUTHORITY GRANTED BY JCS TO ENGAGE ESCORTS WAS NOT USED. PARA 6B OF REF DIRECTED YOU TO ENTER THE ZONE. FORWARD FULL EXPLANATION."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_SovietsFired].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_SovietsFired].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ESCORTS OPENED FIRE ON YOUR UNITS IN INTERNATIONAL WATERS. YOUR ACTIONS ARE CONSIDERED TO HAVE BEEN IN ACCORDANCE WITH PARA 7 OF REF. STROGIY AND THE PETYA CLASS FRIGATE BOTH REMAIN AFLOAT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_SovietsFired].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_SovietsFired].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ESCORTS OPENED FIRE ON YOUR UNITS IN INTERNATIONAL WATERS. YOUR ACTIONS ARE CONSIDERED TO HAVE BEEN IN ACCORDANCE WITH PARA 7 OF REF. STROGIY IS EVALUATED AS SUNK. THE PETYA CLASS FRIGATE REMAINS AFLOAT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_SovietsFired].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_SovietsFired].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ESCORTS OPENED FIRE ON YOUR UNITS IN INTERNATIONAL WATERS. YOUR ACTIONS ARE CONSIDERED TO HAVE BEEN IN ACCORDANCE WITH PARA 7 OF REF. THE PETYA CLASS FRIGATE IS EVALUATED AS SUNK. STROGIY REMAINS AFLOAT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_SovietsFired].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_SovietsFired].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ESCORTS OPENED FIRE ON YOUR UNITS IN INTERNATIONAL WATERS. YOUR ACTIONS ARE CONSIDERED TO HAVE BEEN IN ACCORDANCE WITH PARA 7 OF REF. STROGIY AND THE PETYA CLASS FRIGATE ARE BOTH EVALUATED AS SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_Engaged].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_Engaged].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ESCORTS WERE ENGAGED AFTER AUTHORITY HAD BEEN GRANTED BY JCS. YOUR ACTIONS ARE CONSIDERED TO HAVE BEEN IN ACCORDANCE WITH PARA 7 OF REF. STROGIY AND THE PETYA CLASS FRIGATE BOTH REMAIN AFLOAT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_Engaged].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_Engaged].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ESCORTS WERE ENGAGED AFTER AUTHORITY HAD BEEN GRANTED BY JCS. YOUR ACTIONS ARE CONSIDERED TO HAVE BEEN IN ACCORDANCE WITH PARA 7 OF REF. STROGIY IS EVALUATED AS SUNK. THE PETYA CLASS FRIGATE REMAINS AFLOAT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_Engaged].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_Engaged].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ESCORTS WERE ENGAGED AFTER AUTHORITY HAD BEEN GRANTED BY JCS. YOUR ACTIONS ARE CONSIDERED TO HAVE BEEN IN ACCORDANCE WITH PARA 7 OF REF. THE PETYA CLASS FRIGATE IS EVALUATED AS SUNK. STROGIY REMAINS AFLOAT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_Engaged].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_Engaged].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ESCORTS WERE ENGAGED AFTER AUTHORITY HAD BEEN GRANTED BY JCS. YOUR ACTIONS ARE CONSIDERED TO HAVE BEEN IN ACCORDANCE WITH PARA 7 OF REF. STROGIY AND THE PETYA CLASS FRIGATE ARE BOTH EVALUATED AS SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="YOUR UNITS FIRED ON ESCORTS BEFORE BEING FIRED UPON AND BEFORE AUTHORITY HAD BEEN GRANTED BY JCS. THIS WAS CONTRARY TO PARA 7 OF REF. MOSCOW HAD ANNOUNCED THE ATTACK BEFORE YOUR REPORT WAS RECEIVED HERE. FORWARD FULL REPORT. STROGIY AND THE PETYA CLASS FRIGATE BOTH REMAIN AFLOAT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="YOUR UNITS FIRED ON ESCORTS BEFORE BEING FIRED UPON AND BEFORE AUTHORITY HAD BEEN GRANTED BY JCS. THIS WAS CONTRARY TO PARA 7 OF REF. MOSCOW HAD ANNOUNCED THE ATTACK BEFORE YOUR REPORT WAS RECEIVED HERE. FORWARD FULL REPORT. STROGIY IS EVALUATED AS SUNK. THE PETYA CLASS FRIGATE REMAINS AFLOAT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="YOUR UNITS FIRED ON ESCORTS BEFORE BEING FIRED UPON AND BEFORE AUTHORITY HAD BEEN GRANTED BY JCS. THIS WAS CONTRARY TO PARA 7 OF REF. MOSCOW HAD ANNOUNCED THE ATTACK BEFORE YOUR REPORT WAS RECEIVED HERE. FORWARD FULL REPORT. THE PETYA CLASS FRIGATE IS EVALUATED AS SUNK. STROGIY REMAINS AFLOAT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_StrogiySunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_PetyaSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="YOUR UNITS FIRED ON ESCORTS BEFORE BEING FIRED UPON AND BEFORE AUTHORITY HAD BEEN GRANTED BY JCS. THIS WAS CONTRARY TO PARA 7 OF REF. MOSCOW HAD ANNOUNCED THE ATTACK BEFORE YOUR REPORT WAS RECEIVED HERE. FORWARD FULL REPORT. STROGIY AND THE PETYA CLASS FRIGATE ARE BOTH EVALUATED AS SUNK."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="REPORT YOUR LOSSES BY SEPARATE MESSAGE."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO U.S. SHIPS WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF ONE U.S. SHIP IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF TWO U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF THREE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FOUR U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FIVE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SIX U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SEVEN U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF EIGHT U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF ONE U.S. SHIP IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF TWO U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF THREE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FOUR U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FIVE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SIX U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="7"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SEVEN U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_ShipsLost].Number}" Value="8"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF EIGHT U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT DJIBOUTI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="4. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO REPLY HAS BEEN RECEIVED FROM GOVERNMENT OF OMAN ON USE OF MASIRAH."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_Recovered].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_Recovered].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Bool}" Value="False"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="GOVERNMENT OF OMAN HAS AGREED TO USE OF MASIRAH BY U.S. AIRCRAFT ON CONDITION THAT NO PUBLIC ANNOUNCEMENT IS MADE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_Sunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_Sunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Bool}" Value="False"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="GOVERNMENT OF OMAN HAS AGREED TO USE OF MASIRAH BY U.S. AIRCRAFT ON CONDITION THAT NO PUBLIC ANNOUNCEMENT IS MADE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_AtAden].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_AtAden].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="GOVERNMENT OF OMAN HAS REFUSED USE OF MASIRAH AND ITS OTHER AIRFIELDS TO U.S. AIRCRAFT AND GIVES THE CARGO SHOWN AT ADEN AS ITS REASON. IT IS NOT EXPECTED TO RECONSIDER."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="GOVERNMENT OF OMAN HAS REFUSED USE OF MASIRAH AND ITS OTHER AIRFIELDS TO U.S. AIRCRAFT AND GIVES THE ATTACK ON SOVIET SHIPS AS ITS REASON. IT IS NOT EXPECTED TO RECONSIDER."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M3_AtAden].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_AtAden].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M3_FiredFirst].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="GOVERNMENT OF OMAN HAS REFUSED USE OF MASIRAH AND ITS OTHER AIRFIELDS TO U.S. AIRCRAFT AND GIVES THE ATTACK ON SOVIET SHIPS AND THE CARGO SHOWN AT ADEN AS ITS REASON. IT IS NOT EXPECTED TO RECONSIDER."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="5. (S) FOR CTG 109.4:"/><LineBreak/><Run Text="A. PROCEED TO ARABIAN SEA SOUTH OF KARACHI. NEXT SHIP CONCERNED IS ESTIMATED IN THAT AREA 21 OCT."/><LineBreak/><Run Text="B. NO PORT EN ROUTE IS AVAILABLE FOR REARMING OR REPAIR. USNS KILAUEA HAS BEEN DIRECTED TO MEET YOU 21 OCT. UNTIL THEN AMMUNITION WILL BE CONSERVED."/><LineBreak/><Run Text="C. FURTHER ORDERS WILL BE ISSUED ON ARRIVAL."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>
+</StackPanel></Border></ScrollViewer>

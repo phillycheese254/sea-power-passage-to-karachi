@@ -1,0 +1,183 @@
+<ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Border HorizontalAlignment="Center" VerticalAlignment="Center" Width="900" TextElement.FontFamily="Courier New" TextElement.Foreground="Black" TextElement.FontSize="16" Padding="45">
+<Border.Background><ImageBrush ImageSource="{Binding Assets[bkg_paper]}" Stretch="UniformToFill"/></Border.Background>
+<StackPanel Orientation="Vertical">
+<TextBlock Text="NAVAL MESSAGE" FontFamily="Arial Narrow Bold" FontSize="26" FontWeight="Bold"/>
+<Rectangle HorizontalAlignment="Stretch" Height="1" Fill="Black" Margin="0,4,0,12"/>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="R 271200Z NOV 85"/><LineBreak/><Run Text="FM   COMIDEASTFOR"/><LineBreak/><Run Text="TO   CTG 109.4"/><LineBreak/><Run Text="INFO JCS WASHINGTON DC"/><LineBreak/><Run Text="     USCINCCENT MACDILL AFB FL"/><LineBreak/><Run Text="     CINCPACFLT PEARL HARBOR HI"/><LineBreak/><Run Text="     CINCLANTFLT NORFOLK VA"/><LineBreak/><Run Text="BT"/><LineBreak/><Run Text="SECRET"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: DISSOLUTION OF TASK GROUP 109.4 (S)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 260900Z SEP 85 WHICH ASSIGNS DUTIES AS CTG 109.4"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="1. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="TASK GROUP 109.4 WILL BE DISSOLVED EFFECTIVE 280001Z NOV 85. ON THAT DATE UNITS WILL REVERT TO THEIR FLEET COMMANDERS FOR RETURN TO HOME PORTS. NO FURTHER MOVEMENT OF MERCHANT SHIPPING TO KARACHI UNDER ESCORT IS CONTEMPLATED."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TASK GROUP 109.4 WILL BE DISSOLVED EFFECTIVE 280001Z NOV 85. ON THAT DATE UNITS WILL REVERT TO THEIR FLEET COMMANDERS FOR RETURN TO HOME PORTS. IT IS NOT INTENDED TO PROVIDE ESCORT FOR MERCHANT SHIPPING TO KARACHI AFTER THAT DATE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TASK GROUP 109.4 WILL BE DISSOLVED EFFECTIVE 280001Z NOV 85. ON THAT DATE UNITS WILL REVERT TO THEIR FLEET COMMANDERS FOR RETURN TO HOME PORTS. UNITS WILL NOT CALL AT FOREIGN PORTS ENROUTE EXCEPT IN EMERGENCY."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TASK GROUP 109.4 WILL BE DISSOLVED EFFECTIVE 280001Z NOV 85. ON THAT DATE UNITS WILL REVERT TO THEIR FLEET COMMANDERS FOR RETURN TO HOME PORTS. UNITS WILL REMAIN AT LEAST 50 NM CLEAR OF SOVIET NAVAL VESSELS WHILE IN INDIAN OCEAN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TASK GROUP 109.4 WILL BE DISSOLVED EFFECTIVE 280001Z NOV 85. ON THAT DATE UNITS WILL REVERT TO THEIR FLEET COMMANDERS FOR RETURN TO HOME PORTS. SEARCH FOR CREW OF CONSTANCE WAS TERMINATED 10 NOV."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TASK GROUP 109.4 IS DISSOLVED, ALL UNITS HAVING BEEN LOST. MOVEMENT OF SURVIVORS FROM DJIBOUTI TO CONUS BY AIR IS COMPLETE. YOU WILL REPORT TO CHIEF OF NAVAL OPERATIONS IN CONNECTION WITH INQUIRY NOW BEING CONVENED."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO SHIP OF TASK GROUP WAS LOST DURING PERIOD 28 SEP TO 3 NOV."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE SHIP OF TASK GROUP WAS LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SEVEN SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="EIGHT SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="9"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NINE SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="10"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TEN SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="11"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ELEVEN SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="12"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWELVE SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="13"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THIRTEEN SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="14"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOURTEEN SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="15"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIFTEEN SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="16"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIXTEEN SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="17"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SEVENTEEN SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="18"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="EIGHTEEN SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="19"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NINETEEN SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="20"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWENTY SHIPS OF TASK GROUP WERE LOST DURING PERIOD 28 SEP TO 3 NOV. CASUALTY LISTS WILL BE RELEASED BY NAVY DEPARTMENT WITHOUT REFERENCE TO LOCATION OR CIRCUMSTANCES."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value=" "/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[A_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[A_MahanSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN, LOST 16 OCT, HAD NOT JOINED TASK GROUP AND IS NOT INCLUDED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ANY INQUIRY CONCERNING COMTE DE GRASSE WILL BE REFERRED TO THIS COMMAND WITHOUT COMMENT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[A_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[A_MahanSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN, LOST 16 OCT, HAD NOT JOINED TASK GROUP AND IS NOT INCLUDED. ANY INQUIRY CONCERNING COMTE DE GRASSE WILL BE REFERRED TO THIS COMMAND WITHOUT COMMENT."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (S) FOLLOWING APPLIES TO RECORDS AND PUBLIC AFFAIRS:"/><LineBreak/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="A. DECK LOGS AND TRACK CHARTS FOR PERIOD 26 SEP TO 3 NOV WILL BE FORWARDED TO THIS COMMAND BY OFFICER COURIER. COPIES WILL NOT BE RETAINED ABOARD."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A. DECK LOGS AND TRACK CHARTS FOR PERIOD 26 SEP TO 3 NOV WILL BE FORWARDED TO THIS COMMAND BY OFFICER COURIER. COPIES WILL NOT BE RETAINED ABOARD."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A. DECK LOGS AND TRACK CHARTS FOR PERIOD 26 SEP TO 3 NOV WILL BE FORWARDED TO THIS COMMAND BY OFFICER COURIER. COPIES WILL NOT BE RETAINED ABOARD."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A. DECK LOGS AND TRACK CHARTS FOR PERIOD 26 SEP TO 3 NOV WILL BE FORWARDED TO THIS COMMAND BY OFFICER COURIER. COPIES WILL NOT BE RETAINED ABOARD."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A. DECK LOGS AND TRACK CHARTS FOR PERIOD 26 SEP TO 3 NOV WILL BE FORWARDED TO THIS COMMAND BY OFFICER COURIER. COPIES WILL NOT BE RETAINED ABOARD."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A. ANY LOGS OR TRACK CHARTS SAVED FROM SHIPS LOST WILL BE FORWARDED TO THIS COMMAND BY OFFICER COURIER. COPIES WILL NOT BE RETAINED."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><LineBreak/><Run Text="B. ALL PERSONNEL WILL BE REMINDED THAT OPERATIONS OF TASK GROUP REMAIN CLASSIFIED AND ARE NOT TO BE DISCUSSED WITH FAMILIES OR PRESS."/><LineBreak/><Run Text="C. IN RESPONSE TO QUERY ONLY, IT MAY BE STATED THAT SHIPS WERE ENGAGED IN SEARCH FOR MINES PRIOR TO 3 NOV."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="4. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="THE EFFORTS OF ALL HANDS DURING THIS PERIOD ARE APPRECIATED."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_Broken].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="PLEASE CONVEY TO ALL HANDS MY APPRECIATION FOR A DIFFICULT TASK WELL DONE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_SovietsSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="PERFORMANCE OF ALL UNITS 3 NOV WAS OUTSTANDING. IT IS REGRETTED THAT THIS CANNOT BE RECOGNIZED PUBLICLY. WELL DONE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_StepBack].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="PLEASE CONVEY TO ALL HANDS MY APPRECIATION FOR THEIR PERFORMANCE UNDER DIFFICULT CIRCUMSTANCES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ConstanceSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THE EFFORTS OF ALL HANDS DURING THIS PERIOD ARE APPRECIATED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M7_ForceLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF YOUR SHIPS AND MEN IS DEEPLY REGRETTED BY THIS COMMAND."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>
+</StackPanel></Border></ScrollViewer>

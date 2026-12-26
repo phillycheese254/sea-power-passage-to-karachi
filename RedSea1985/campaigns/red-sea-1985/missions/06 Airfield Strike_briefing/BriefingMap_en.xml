@@ -1,0 +1,32 @@
+<Viewbox Margin="20" HorizontalAlignment="Center" VerticalAlignment="Center" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Canvas Width="1095" Height="662" ClipToBounds="True">
+<Image Source="{Binding Assets[chart_6]}"/>
+<Path Data="M 455,515 L 455,321" Stroke="#5A3C32" StrokeThickness="2" StrokeDashArray="5 4"/>
+<Path Data="M 661,515 L 661,231" Stroke="#5A3C32" StrokeThickness="2" StrokeDashArray="5 4"/>
+<TextBlock Canvas.Left="485" Canvas.Top="454" Width="220" TextAlignment="Center" FontSize="12" FontWeight="Bold" Foreground="#5A3C32" Text="Overflight permitted"/>
+<Path Data="M 441.5,552.8 A 13,13 0 1 1 467.5,552.8 A 13,13 0 1 1 441.5,552.8 Z" Stroke="Black" StrokeThickness="1.6" Fill="#80E0FF"/>
+<TextBlock Canvas.Left="435" Canvas.Top="545" Width="40" TextAlignment="Center" FontSize="12" FontWeight="Bold" Foreground="Black" Text="TG"/>
+<TextBlock Canvas.Left="283" Canvas.Top="545" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.FriendColour}" Text="Launch area"/>
+<Path Data="M 565.5,374.8 L 565.5,363.8 A 13,13 0 0 1 591.5,363.8 L 591.5,374.8" Stroke="Black" StrokeThickness="1.6" Fill="#80E0FF"/>
+<Path Data="M 570.5,358.8 L 586.5,367.8 L 586.5,358.8 L 570.5,367.8 Z" Stroke="Black" StrokeThickness="1.6" Fill="Black"/>
+<TextBlock Canvas.Left="468" Canvas.Top="377" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.FriendColour}" Text="Strike aircraft"/>
+<Path Data="M 572.3,204.0 L 590.3,222.0 L 572.3,240.0 L 554.3,222.0 Z" Stroke="Black" StrokeThickness="1.6" Fill="#FF8080"/>
+<Path Data="M 564.3,201.0 L 580.3,201.0" Stroke="Black" StrokeThickness="4"/>
+<Path Data="M 562.3,222.0 L 582.3,222.0" Stroke="Black" StrokeThickness="1.6"/>
+<Path Data="M 566.3,216.0 L 578.3,228.0" Stroke="Black" StrokeThickness="1.6"/>
+<TextBlock Canvas.Left="406" Canvas.Top="210" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.HostileColour}" Text="Kandahar"/>
+<TextBlock Canvas.Left="396" Canvas.Top="226" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.HostileColour}" Text="TU-16, SU-24"/>
+<Path Data="M 713.6,41.1 L 731.6,59.1 L 713.6,77.1 L 695.6,59.1 Z" Stroke="Black" StrokeThickness="1.6" Fill="#FF8080"/>
+<Path Data="M 705.6,38.1 L 721.6,38.1" Stroke="Black" StrokeThickness="4"/>
+<Path Data="M 703.6,59.1 L 723.6,59.1" Stroke="Black" StrokeThickness="1.6"/>
+<Path Data="M 707.6,53.1 L 719.6,65.1" Stroke="Black" StrokeThickness="1.6"/>
+<TextBlock Canvas.Left="554" Canvas.Top="47" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.HostileColour}" Text="Bagram"/>
+<TextBlock Canvas.Left="552" Canvas.Top="63" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.HostileColour}" Text="TU-22M"/>
+<TextBlock Canvas.Left="552" Canvas.Top="540" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="Black" Text="Karachi"/>
+<TextBlock Canvas.Left="427" Canvas.Top="132" Width="220" TextAlignment="Center" FontSize="16" FontWeight="Bold" Foreground="Black" Text="AFGHANISTAN"/>
+<TextBlock Canvas.Left="667" Canvas.Top="298" Width="220" TextAlignment="Center" FontSize="16" FontWeight="Bold" Foreground="Black" Text="PAKISTAN"/>
+<TextBlock Canvas.Left="824" Canvas.Top="406" Width="220" TextAlignment="Center" FontSize="16" FontWeight="Bold" Foreground="Black" Text="INDIA"/>
+<TextBlock Canvas.Left="109" Canvas.Top="619" Width="220" TextAlignment="Center" FontSize="16" FontWeight="Bold" Foreground="Black" Text="OMAN"/>
+<TextBlock Canvas.Left="485" Canvas.Top="624" Width="220" TextAlignment="Center" FontSize="18" FontWeight="Bold" Foreground="SteelBlue" FontStyle="Italic" Text="Arabian Sea"/>
+<Border Canvas.Right="10" Canvas.Bottom="10" BorderThickness="5" BorderBrush="White"><Grid><Image Stretch="Uniform" Source="{Binding Assets[region_6]}" Width="250"/><Border BorderThickness="2" HorizontalAlignment="Left" VerticalAlignment="Top" Width="167" Height="100" Margin="43,34,0,0" BorderBrush="{StaticResource Brush.Border.FocusAccent}"/></Grid></Border>
+</Canvas></Viewbox>

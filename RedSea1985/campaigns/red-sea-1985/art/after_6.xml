@@ -1,0 +1,1867 @@
+<ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Border HorizontalAlignment="Center" VerticalAlignment="Center" Width="900" TextElement.FontFamily="Courier New" TextElement.Foreground="Black" TextElement.FontSize="16" Padding="45">
+<Border.Background><ImageBrush ImageSource="{Binding Assets[bkg_paper]}" Stretch="UniformToFill"/></Border.Background>
+<StackPanel Orientation="Vertical">
+<TextBlock Text="NAVAL MESSAGE" FontFamily="Arial Narrow Bold" FontSize="26" FontWeight="Bold"/>
+<Rectangle HorizontalAlignment="Stretch" Height="1" Fill="Black" Margin="0,4,0,12"/>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="O 281500Z OCT 85"/><LineBreak/><Run Text="FM   COMIDEASTFOR"/><LineBreak/><Run Text="TO   CTG 109.4"/><LineBreak/><Run Text="INFO JCS WASHINGTON DC"/><LineBreak/><Run Text="     USCINCCENT MACDILL AFB FL"/><LineBreak/><Run Text="     CINCPACFLT PEARL HARBOR HI"/><LineBreak/><Run Text="BT"/><LineBreak/><Run Text="TOP SECRET"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: ATTACK ON SOVIET AIRCRAFT IN AFGHANISTAN (TS)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 270800Z OCT 85 WHICH DIRECTS ATTACK"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="1. (TS) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO AIRCRAFT WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE SU-24 WAS DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SEVEN SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="EIGHT SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-16 WAS DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-16 AND ONE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-16 AND TWO SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-16 AND THREE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-16 AND FOUR SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-16 AND FIVE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-16 AND SIX SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-16 AND SEVEN SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-16 AND EIGHT SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-16 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-16 AND ONE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-16 AND TWO SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-16 AND THREE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-16 AND FOUR SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-16 AND FIVE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-16 AND SIX SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-16 AND SEVEN SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-16 AND EIGHT SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-16 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-16 AND ONE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-16 AND TWO SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-16 AND THREE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-16 AND FOUR SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-16 AND FIVE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-16 AND SIX SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-16 AND SEVEN SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-16 AND EIGHT SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR TU-16 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR TU-16 AND ONE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR TU-16 AND TWO SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR TU-16 AND THREE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR TU-16 AND FOUR SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR TU-16 AND FIVE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR TU-16 AND SIX SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR TU-16 AND SEVEN SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR TU-16 AND EIGHT SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE TU-16 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE TU-16 AND ONE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE TU-16 AND TWO SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE TU-16 AND THREE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE TU-16 AND FOUR SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE TU-16 AND FIVE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE TU-16 AND SIX SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE TU-16 AND SEVEN SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE TU-16 AND EIGHT SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX TU-16 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX TU-16 AND ONE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX TU-16 AND TWO SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX TU-16 AND THREE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX TU-16 AND FOUR SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX TU-16 AND FIVE SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX TU-16 AND SIX SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX TU-16 AND SEVEN SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Tu16Ground].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Su24Ground].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX TU-16 AND EIGHT SU-24 WERE DESTROYED OR DISABLED ON THE GROUND AT KANDAHAR."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO ASSESSMENT OF BAGRAM IS AVAILABLE."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. ONE SOVIET AIRCRAFT WAS SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. TWO SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. THREE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. FOUR SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. FIVE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. SIX SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. SEVEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. EIGHT SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="9"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. NINE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="10"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. TEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="11"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. ELEVEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="12"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. TWELVE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="13"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. THIRTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="14"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. FOURTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="15"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. FIFTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="16"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. SIXTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="17"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. SEVENTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="18"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. EIGHTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="19"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. NINETEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="0"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="20"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO TU-22M AT BAGRAM REMAIN SERVICEABLE. TWENTY SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. ONE SOVIET AIRCRAFT WAS SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. TWO SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. THREE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. FOUR SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. FIVE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. SIX SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. SEVEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. EIGHT SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="9"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. NINE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="10"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. TEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="11"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. ELEVEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="12"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. TWELVE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="13"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. THIRTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="14"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. FOURTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="15"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. FIFTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="16"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. SIXTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="17"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. SEVENTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="18"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. EIGHTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="19"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. NINETEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="20"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE TU-22M AT BAGRAM REMAINS SERVICEABLE. TWENTY SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. ONE SOVIET AIRCRAFT WAS SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. TWO SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. THREE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. FOUR SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. FIVE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. SIX SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. SEVEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. EIGHT SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="9"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. NINE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="10"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. TEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="11"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. ELEVEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="12"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. TWELVE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="13"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. THIRTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="14"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. FOURTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="15"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. FIFTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="16"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. SIXTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="17"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. SEVENTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="18"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. EIGHTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="19"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. NINETEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="20"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TU-22M AT BAGRAM REMAIN SERVICEABLE. TWENTY SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. ONE SOVIET AIRCRAFT WAS SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. TWO SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. THREE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. FOUR SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. FIVE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. SIX SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. SEVEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. EIGHT SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="9"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. NINE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="10"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. TEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="11"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. ELEVEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="12"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. TWELVE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="13"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. THIRTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="14"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. FOURTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="15"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. FIFTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="16"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. SIXTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="17"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. SEVENTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="18"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. EIGHTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="19"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. NINETEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="20"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE TU-22M AT BAGRAM REMAIN SERVICEABLE. TWENTY SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. ONE SOVIET AIRCRAFT WAS SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. TWO SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. THREE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. FOUR SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. FIVE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. SIX SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. SEVEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. EIGHT SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="9"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. NINE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="10"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. TEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="11"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. ELEVEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="12"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. TWELVE SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="13"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. THIRTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="14"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. FOURTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="15"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. FIFTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="16"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. SIXTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="17"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. SEVENTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="18"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. EIGHTEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="19"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. NINETEEN SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Counted].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_BackfiresLeft].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShotDown].Number}" Value="20"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL FOUR TU-22M AT BAGRAM REMAIN SERVICEABLE. TWENTY SOVIET AIRCRAFT WERE SHOT DOWN."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value=" "/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE U.S. AIRCRAFT WAS LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SEVEN U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="EIGHT U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="9"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NINE U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="10"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TEN U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="11"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ELEVEN U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="12"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWELVE U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="13"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THIRTEEN U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="14"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOURTEEN U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="15"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIFTEEN U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="16"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIXTEEN U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="17"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SEVENTEEN U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="18"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="EIGHTEEN U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER WAS LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A WAS LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND ONE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND ONE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND TWO OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND TWO OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND THREE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND THREE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND FOUR OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND FOUR OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND FIVE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND FIVE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="7"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND SIX OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="7"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND SIX OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="8"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND SEVEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="8"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND SEVEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="9"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND EIGHT OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="9"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND EIGHT OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="10"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND NINE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="10"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND NINE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="11"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND TEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="11"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND TEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="12"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND ELEVEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="12"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND ELEVEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="13"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND TWELVE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="13"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND TWELVE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="14"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND THIRTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="14"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND THIRTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="15"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND FOURTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="15"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND FOURTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="16"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND FIFTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="16"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND FIFTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="17"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND SIXTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="17"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND SIXTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="18"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND SEVENTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="18"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="E-3A AND SEVENTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER AND E-3A WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND ONE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND TWO OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND THREE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND FOUR OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="7"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND FIVE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="8"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND SIX OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="9"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND SEVEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="10"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND EIGHT OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="11"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND NINE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="12"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND TEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="13"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND ELEVEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="14"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND TWELVE OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="15"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND THIRTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="16"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND FOURTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="17"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND FIFTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_PlanesLost].Number}" Value="18"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_TankerLost].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_AwacsLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="KC-10 TANKER, E-3A AND SIXTEEN OTHER U.S. AIRCRAFT WERE LOST."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (TS) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="REPORT YOUR LOSSES BY SEPARATE MESSAGE."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO U.S. SHIPS WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF ONE U.S. SHIP IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF TWO U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF THREE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FOUR U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FIVE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SIX U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SEVEN U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF EIGHT U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF ONE U.S. SHIP IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF TWO U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF THREE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FOUR U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FIVE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SIX U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="7"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SEVEN U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShipsLost].Number}" Value="8"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF EIGHT U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value=" "/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="COMTE DE GRASSE WAS SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. COMTE DE GRASSE WAS SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="COMTE DE GRASSE WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="COMTE DE GRASSE WAS SUNK. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. COMTE DE GRASSE WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. COMTE DE GRASSE WAS SUNK. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="COMTE DE GRASSE WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. COMTE DE GRASSE WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (TS) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="AMMUNITION SHIP HAS ARRIVED."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M5_Through].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Through].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SHIPS OF SEVENTH FLEET AND AMMUNITION SHIP HAVE ARRIVED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M5_Sunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Sunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SHIPS OF SEVENTH FLEET AND AMMUNITION SHIP HAVE ARRIVED."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="REARM, COMPLETE REPAIRS AND REPORT WHEN READY FOR SEA."/>
+<Style.Triggers>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value=" "/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_Hit].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_Hit].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MOSCOW HAS REPORTED EXPLOSIONS AT AMMUNITION DUMPS IN AFGHANISTAN AND ATTRIBUTES THEM TO REBELS."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M6_CrewLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M6_CrewLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MOSCOW HAS CHARGED THE UNITED STATES WITH AN ATTACK ON AFGHANISTAN AND A CAPTURED U.S. AIRMAN HAS BEEN SHOWN ON KABUL TELEVISION. WASHINGTON HAS STATED THAT THE OPERATION WAS A SINGLE ACTION."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>
+</StackPanel></Border></ScrollViewer>

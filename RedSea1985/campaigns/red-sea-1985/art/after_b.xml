@@ -1,0 +1,152 @@
+<ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Border HorizontalAlignment="Center" VerticalAlignment="Center" Width="900" TextElement.FontFamily="Courier New" TextElement.Foreground="Black" TextElement.FontSize="16" Padding="45">
+<Border.Background><ImageBrush ImageSource="{Binding Assets[bkg_paper]}" Stretch="UniformToFill"/></Border.Background>
+<StackPanel Orientation="Vertical">
+<TextBlock Text="NAVAL MESSAGE" FontFamily="Arial Narrow Bold" FontSize="26" FontWeight="Bold"/>
+<Rectangle HorizontalAlignment="Stretch" Height="1" Fill="Black" Margin="0,4,0,12"/>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="O 180800Z OCT 85"/><LineBreak/><Run Text="FM   COMIDEASTFOR"/><LineBreak/><Run Text="TO   CTG 109.4"/><LineBreak/><Run Text="INFO JCS WASHINGTON DC"/><LineBreak/><Run Text="     CINCPACFLT PEARL HARBOR HI"/><LineBreak/><Run Text="     COMSUBPAC"/><LineBreak/><Run Text="BT"/><LineBreak/><Run Text="TOP SECRET"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: LANDING AT VLADIVOSTOK (TS)"/><LineBreak/><Run Text="REF:  COMSUBPAC 160200Z OCT 85 WHICH DIRECTS LANDING BY CAVALLA"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="1. (TS) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="CAVALLA DID NOT LAND THE PARTY BEFORE DAYLIGHT 18 OCT AND IS RETURNING TO PEARL HARBOR. OPERATION HAS BEEN CANCELED."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Ashore].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Ashore].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="CAVALLA LANDED THE PARTY NIGHT OF 17 OCT BUT DID NOT RECOVER IT BEFORE DAYLIGHT. PARTY IS PRESUMED CAPTURED. CAVALLA HAS LEFT THE AREA."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Back].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Back].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="CAVALLA LANDED THE PARTY NIGHT OF 17 OCT AND RECOVERED IT WITHOUT CASUALTIES. SHE IS RETURNING TO PEARL HARBOR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="CAVALLA HAS NOT REPORTED SINCE EVENING OF 17 OCT AND IS PRESUMED LOST WITH ALL HANDS, INCLUDING THE PARTY, WHICH HAD NOT BEEN LANDED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Ashore].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Ashore].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="CAVALLA HAS NOT REPORTED SINCE NIGHT OF 17 OCT AND IS PRESUMED LOST WITH ALL HANDS. PARTY HAD ALREADY BEEN LANDED AND IS PRESUMED CAPTURED."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (TS) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO DEVICE WAS PLACED ON THE TELEPHONE CABLE. YOUR INFORMATION ON SOVIET MOVEMENTS WILL BE LIMITED TO THAT AVAILABLE FROM OTHER SOURCES."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_TapIn].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_TapIn].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="DEVICE WAS PLACED ON THE TELEPHONE CABLE BUT MUST BE PRESUMED FOUND FOLLOWING LOSS OF THE PARTY. NO INFORMATION HAS BEEN RECEIVED FROM IT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="DEVICE ON THE TELEPHONE CABLE IS OPERATING. INFORMATION ON SOVIET SHIPS, SUBMARINES AND AIRCRAFT WHICH CONCERNS YOU WILL BE PASSED TO YOU AS IT IS RECEIVED."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (TS) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO CHARGE WAS PLACED ON EITHER CRUISER. VLADIVOSTOK AND TALLINN ARE BOTH EXPECTED TO SAIL WITH THE DETACHMENT."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Ashore].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Ashore].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Found].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Found].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO CHARGE WAS PLACED BECAUSE THE HARBOR HAD BEEN ALERTED. VLADIVOSTOK AND TALLINN ARE BOTH EXPECTED TO SAIL WITH THE DETACHMENT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Charge].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Charge].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A CHARGE WAS PLACED ON ONE OF THE CRUISERS BUT IS PRESUMED TO HAVE BEEN FOUND AND REMOVED. VLADIVOSTOK AND TALLINN ARE BOTH EXPECTED TO SAIL WITH THE DETACHMENT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_SabVladivostok].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_SabVladivostok].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A CHARGE WAS PLACED ON THE PROPELLER SHAFT OF VLADIVOSTOK AND IS EXPECTED TO TAKE EFFECT SOME DAYS AFTER SHE HAS SAILED. TALLINN IS NOT AFFECTED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_SabTallinn].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_SabTallinn].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A CHARGE WAS PLACED ON THE PROPELLER SHAFT OF TALLINN AND IS EXPECTED TO TAKE EFFECT SOME DAYS AFTER SHE HAS SAILED. VLADIVOSTOK IS NOT AFFECTED."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="4. (TS) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="THERE IS NO INDICATION THAT CAVALLA WAS DETECTED."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="CIRCUMSTANCES OF HER LOSS ARE NOT KNOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Found].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Found].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="HARBOR WAS PLACED ON ALERT DURING THE NIGHT AND IT IS ASSUMED THAT SOVIETS KNOW A U.S. SUBMARINE WAS PRESENT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Attacked].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Attacked].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="HARBOR WAS PLACED ON ALERT AFTER CAVALLA ATTACKED SHIPS IN THE APPROACHES. PARA 7C OF REF PERMITTED USE OF WEAPONS ONLY TO PREVENT LOSS OF THE SHIP."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value=" "/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE SOVIET PATROL SHIP WAS SUNK IN THE APPROACHES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A MERCHANT SHIP WAS ALSO SUNK. HER FLAG IS BEING ESTABLISHED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE SOVIET PATROL SHIP WAS SUNK IN THE APPROACHES. A MERCHANT SHIP WAS ALSO SUNK. HER FLAG IS BEING ESTABLISHED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES. A MERCHANT SHIP WAS ALSO SUNK. HER FLAG IS BEING ESTABLISHED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES. A MERCHANT SHIP WAS ALSO SUNK. HER FLAG IS BEING ESTABLISHED."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="5. (TS) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO STATEMENT HAS BEEN MADE BY MOSCOW."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Found].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Found].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TASS ANNOUNCED TODAY THAT A FOREIGN SUBMARINE HAD BEEN DRIVEN OUT OF SOVIET TERRITORIAL WATERS NEAR VLADIVOSTOK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Attacked].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Attacked].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MOSCOW ANNOUNCED TODAY THAT A U.S. SUBMARINE HAD ATTACKED SHIPS IN SOVIET TERRITORIAL WATERS NEAR VLADIVOSTOK. U.S. GOVERNMENT HAS DENIED KNOWLEDGE OF THE MATTER."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Ashore].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Ashore].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MOSCOW ANNOUNCED TODAY THAT A GROUP OF U.S. SABOTEURS HAD BEEN CAPTURED NEAR VLADIVOSTOK AND WOULD BE PLACED ON TRIAL. U.S. GOVERNMENT HAS DENIED KNOWLEDGE OF THE OPERATION. CRUISER ADMIRAL FOKIN IS NOW REPORTED PREPARING TO SAIL WITH THE DETACHMENT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MOSCOW ANNOUNCED TODAY THAT A U.S. SUBMARINE HAD BEEN SUNK IN SOVIET TERRITORIAL WATERS NEAR VLADIVOSTOK. U.S. GOVERNMENT HAS DENIED KNOWLEDGE OF THE OPERATION. CRUISER ADMIRAL FOKIN IS NOW REPORTED PREPARING TO SAIL WITH THE DETACHMENT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Ashore].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Ashore].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MOSCOW ANNOUNCED TODAY THAT A U.S. SUBMARINE HAD BEEN SUNK NEAR VLADIVOSTOK AND THAT A GROUP OF SABOTEURS LANDED FROM HER HAD BEEN CAPTURED. U.S. GOVERNMENT HAS DENIED KNOWLEDGE OF THE OPERATION. CRUISER ADMIRAL FOKIN IS NOW REPORTED PREPARING TO SAIL WITH THE DETACHMENT."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="6. (TS) FOR CTG 109.4:"/><LineBreak/><Run Text="A. SOVIET CRUISER DETACHMENT IS ESTIMATED TO REACH ARABIAN SEA IN FIRST DAYS OF NOVEMBER."/><LineBreak/><Run Text="B. THIS OPERATION WILL NOT BE DISCUSSED WITH PERSONNEL WHO DO NOT REQUIRE KNOWLEDGE OF IT."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>
+</StackPanel></Border></ScrollViewer>

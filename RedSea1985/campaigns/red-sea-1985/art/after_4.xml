@@ -1,0 +1,263 @@
+<ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Border HorizontalAlignment="Center" VerticalAlignment="Center" Width="900" TextElement.FontFamily="Courier New" TextElement.Foreground="Black" TextElement.FontSize="16" Padding="45">
+<Border.Background><ImageBrush ImageSource="{Binding Assets[bkg_paper]}" Stretch="UniformToFill"/></Border.Background>
+<StackPanel Orientation="Vertical">
+<TextBlock Text="NAVAL MESSAGE" FontFamily="Arial Narrow Bold" FontSize="26" FontWeight="Bold"/>
+<Rectangle HorizontalAlignment="Stretch" Height="1" Fill="Black" Margin="0,4,0,12"/>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="O 211000Z OCT 85"/><LineBreak/><Run Text="FM   COMIDEASTFOR"/><LineBreak/><Run Text="TO   CTG 109.4"/><LineBreak/><Run Text="INFO JCS WASHINGTON DC"/><LineBreak/><Run Text="     USCINCCENT MACDILL AFB FL"/><LineBreak/><Run Text="     CINCPACFLT PEARL HARBOR HI"/><LineBreak/><Run Text="     USNS KILAUEA"/><LineBreak/><Run Text="BT"/><LineBreak/><Run Text="SECRET"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: SUBMARINE SEARCH SOUTH OF KARACHI (S)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 191400Z OCT 85 WHICH DIRECTS SUBMARINE SEARCH"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="1. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="RESULTS OF SEARCH HAVE NOT BEEN REPORTED. SUBMARINES ARE CARRIED AS FOLLOWS:"/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SEARCH HAS BEEN DISCONTINUED. SUBMARINES ARE EVALUATED AS FOLLOWS:"/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_AllSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_AllSunk].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Bool}" Value="False"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SEARCH IS COMPLETE. SUBMARINES ARE EVALUATED AS FOLLOWS:"/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_AllSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_AllSunk].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SEARCH IS COMPLETE. SUBMARINES ARE EVALUATED AS FOLLOWS:"/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><LineBreak/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="A. VICTOR CLASS: NOT ACCOUNTED FOR."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_VictorSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_VictorSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A. VICTOR CLASS: SUNK."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><LineBreak/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="B. KILO CLASS: NOT ACCOUNTED FOR."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Bool}" Value="False"/>
+<Condition Binding="{Binding CampaignVariables[M4_DieselSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_DieselSunk].Bool}" Value="False"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="B. KILO CLASS: NOT ACCOUNTED FOR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Bool}" Value="False"/>
+<Condition Binding="{Binding CampaignVariables[M4_DieselSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_DieselSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="B. KILO CLASS: SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_DieselSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_DieselSunk].Bool}" Value="False"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="B. FOXTROT CLASS: NOT ACCOUNTED FOR."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_KiloSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_DieselSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_DieselSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="B. FOXTROT CLASS: SUNK."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value=" "/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOXTROT CLASS ENCOUNTERED OFF DJIBOUTI 28 SEP: ALSO AT LARGE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M1_FoxtrotEscaped].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_FoxtrotSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_FoxtrotSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOXTROT CLASS ENCOUNTERED OFF DJIBOUTI 28 SEP: ALSO SUNK."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><LineBreak/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="C. MISSILE SUBMARINES: NONE SUNK. ONE OR MORE ASSUMED TO REMAIN IN ARABIAN SEA."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="C. MISSILE SUBMARINES K-325, CHARLIE CLASS, AND K-175, ECHO CLASS: BOTH ASSUMED TO REMAIN IN ARABIAN SEA."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_CharlieSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_CharlieSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Bool}" Value="False"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="C. MISSILE SUBMARINES: ONE CHARLIE CLASS SUNK. OTHERS MAY REMAIN IN ARABIAN SEA."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_CharlieSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_CharlieSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="C. MISSILE SUBMARINES: ONE CHARLIE CLASS SUNK. K-175, ECHO CLASS, IS ASSUMED TO REMAIN IN ARABIAN SEA."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_EchoSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_EchoSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Bool}" Value="False"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="C. MISSILE SUBMARINES: ONE ECHO CLASS SUNK. OTHERS MAY REMAIN IN ARABIAN SEA."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_EchoSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_EchoSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Tap].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="C. MISSILE SUBMARINES: ONE ECHO CLASS SUNK. K-325, CHARLIE CLASS, IS ASSUMED TO REMAIN IN ARABIAN SEA."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_CharlieSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_CharlieSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_EchoSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_EchoSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="C. MISSILE SUBMARINES: ONE CHARLIE CLASS AND ONE ECHO CLASS SUNK."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO REPORT HAS BEEN RECEIVED FROM PATROL SQUADRON."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ALL P-3 AIRCRAFT RETURNED SAFELY."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ONE P-3 AIRCRAFT WAS LOST. SEARCH FOR HER CREW IS CONTINUING. NO REPLACEMENT IS AVAILABLE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO P-3 AIRCRAFT WERE LOST. SEARCH FOR THEIR CREWS IS CONTINUING. NO REPLACEMENTS ARE AVAILABLE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE P-3 AIRCRAFT WERE LOST. SEARCH FOR THEIR CREWS IS CONTINUING. NO REPLACEMENTS ARE AVAILABLE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR P-3 AIRCRAFT WERE LOST. SEARCH FOR THEIR CREWS IS CONTINUING. NO REPLACEMENTS ARE AVAILABLE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE P-3 AIRCRAFT WERE LOST. SEARCH FOR THEIR CREWS IS CONTINUING. NO REPLACEMENTS ARE AVAILABLE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_Done].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_P3Lost].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX P-3 AIRCRAFT WERE LOST. SEARCH FOR THEIR CREWS IS CONTINUING. NO REPLACEMENTS ARE AVAILABLE."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="REPORT YOUR LOSSES BY SEPARATE MESSAGE."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO U.S. SHIPS WERE LOST."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF ONE U.S. SHIP IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF TWO U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF THREE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FOUR U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FIVE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SIX U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SEVEN U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF EIGHT U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="1"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF ONE U.S. SHIP IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="2"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF TWO U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="3"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF THREE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FOUR U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF FIVE U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SIX U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="7"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="7"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SEVEN U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_ShipsLost].Number}" Value="8"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="8"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF EIGHT U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT KARACHI. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value=" "/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[Mahan_Lost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[Mahan_Lost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="4. (S) SHIP CONCERNED IS MV DONA PAZ, HONDURAN FLAG. SHE WAS DELAYED BY MACHINERY REPAIRS AND IS NOW ESTIMATED OFF MASIRAH 25 OCT EN ROUTE KARACHI AT 14 KNOTS. TWO SOVIET DESTROYERS SAILED SOCOTRA THIS MORNING. THEIR DESTINATION IS NOT KNOWN."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="5. (S) FOR CTG 109.4:"/><LineBreak/><Run Text="A. REARM FROM USNS KILAUEA AND COMPLETE SUCH REPAIRS AS CAN BE MADE AT SEA."/><LineBreak/><Run Text="B. KILAUEA WILL DEPART ON COMPLETION. NO FURTHER REARMING IS EXPECTED BEFORE END OF MONTH."/><LineBreak/><Run Text="C. BE PREPARED TO PROTECT DONA PAZ. FURTHER ORDERS WILL BE ISSUED BY SEPARATE MESSAGE."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>
+</StackPanel></Border></ScrollViewer>
