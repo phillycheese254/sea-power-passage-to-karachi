@@ -8,9 +8,8 @@
 <Path Data="M 229.5,127.9 A 13,13 0 1 1 255.5,127.9 A 13,13 0 1 1 229.5,127.9 Z" Stroke="Black" StrokeThickness="1.6" Fill="#80E0FF"/>
 <TextBlock Canvas.Left="222" Canvas.Top="120" Width="40" TextAlignment="Center" FontSize="12" FontWeight="Bold" Foreground="Black" Text="DD"/>
 <Path Data="M 258.5,127.9 A 13,13 0 1 1 284.5,127.9 A 13,13 0 1 1 258.5,127.9 Z" Stroke="Black" StrokeThickness="1.6" Fill="#80E0FF"/>
-<Path Data="M 262.5,128.9 L 280.5,128.9 L 277.5,133.9 L 265.5,133.9 Z" Stroke="Black" StrokeThickness="1.6" Fill="Black"/>
-<Path Data="M 265.5,128.9 L 265.5,122.9 L 269.5,122.9 L 269.5,128.9 Z" Stroke="Black" StrokeThickness="1.6" Fill="Black"/>
-<TextBlock Canvas.Left="146" Canvas.Top="94" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.FriendColour}" Text="MAHAN and Cape Lookout"/>
+<TextBlock Canvas.Left="251" Canvas.Top="120" Width="40" TextAlignment="Center" FontSize="12" FontWeight="Bold" Foreground="Black" Text="AE"/>
+<TextBlock Canvas.Left="146" Canvas.Top="94" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.FriendColour}" Text="MAHAN and Santa Barbara"/>
 <Path Data="M 466.2,333.8 L 484.2,351.8 L 466.2,369.8 L 448.2,351.8 Z" Stroke="Black" StrokeThickness="1.6" Fill="#FF8080"/>
 <Path Data="M 462.2,351.8 A 4,4 0 1 1 470.2,351.8 A 4,4 0 1 1 462.2,351.8 Z" Stroke="Black" StrokeThickness="1.6" Fill="Black"/>
 <TextBlock Canvas.Left="398" Canvas.Top="344" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.HostileColour}" Text="Perim"/>

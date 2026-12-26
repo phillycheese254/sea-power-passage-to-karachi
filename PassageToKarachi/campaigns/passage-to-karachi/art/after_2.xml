@@ -89,30 +89,46 @@
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="RADIO ADEN HAS ANNOUNCED LOSS OF AT LEAST ONE CIVILIAN VESSEL WITH ALL HANDS NIGHT OF 4 OCT AND ATTRIBUTES THIS TO U.S. WARSHIPS. THIS IS CONSISTENT WITH YOUR REPORTS, WHICH ALSO INDICATE THAT A MINELAYER WAS TAKEN UNDER FIRE BEFORE SHE HAD BEEN IDENTIFIED. AN INVESTIGATING OFFICER WILL JOIN AT BERBERA AND ALL LOGS AND RADAR PLOTS WILL BE PRESERVED FOR HIS USE."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="4. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
-<Setter Property="Text" Value="TORPEDO BOATS AT ADEN DID NOT SAIL NIGHT OF 4 OCT BUT REMAIN AT SHORT NOTICE."/>
+<Setter Property="Text" Value="TWO TORPEDO BOATS WHICH WERE AT SEA NIGHT OF 4 OCT TOOK NO ACTION AND HAVE RETURNED TO ADEN."/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M2_BoatsFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_BoatsFirst].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS WERE TAKEN UNDER FIRE BY YOUR UNITS BEFORE THEY HAD ATTACKED. BOTH HAVE RETURNED TO PORT. THIS ACTION WAS NOT AUTHORIZED BY REF. FORWARD FULL REPORT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M2_BoatsFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_BoatsFirst].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_BoatLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_BoatLost].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS WERE TAKEN UNDER FIRE BY YOUR UNITS BEFORE THEY HAD ATTACKED. ONE HAS RETURNED TO PORT AND THE OTHER IS EVALUATED AS SUNK. THIS ACTION WAS NOT AUTHORIZED BY REF. FORWARD FULL REPORT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M2_BoatsFirst].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_BoatsFirst].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_BoatsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_BoatsSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS WERE TAKEN UNDER FIRE BY YOUR UNITS BEFORE THEY HAD ATTACKED. BOTH ARE EVALUATED AS SUNK. NO ANNOUNCEMENT HAS BEEN MADE BY ADEN OR MOSCOW. THIS ACTION WAS NOT AUTHORIZED BY REF. FORWARD FULL REPORT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="INTERCEPTED TRANSMISSIONS INDICATE TWO TORPEDO BOATS SAILED ADEN IN SUPPORT OF TRAWLERS. BOTH RETURNED TO PORT WITHOUT ATTACKING."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="INTERCEPTED TRANSMISSIONS INDICATE TWO TORPEDO BOATS AT SEA WERE ORDERED TO SUPPORT TRAWLERS. BOTH RETURNED TO PORT WITHOUT ATTACKING."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatLost].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatLost].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="INTERCEPTED TRANSMISSIONS INDICATE TWO TORPEDO BOATS SAILED ADEN IN SUPPORT OF TRAWLERS. ONE HAS RETURNED TO PORT AND THE OTHER IS EVALUATED AS SUNK."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="INTERCEPTED TRANSMISSIONS INDICATE TWO TORPEDO BOATS AT SEA WERE ORDERED TO SUPPORT TRAWLERS. ONE HAS RETURNED TO PORT AND THE OTHER IS EVALUATED AS SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatsSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatsSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="INTERCEPTED TRANSMISSIONS INDICATE TWO TORPEDO BOATS SAILED ADEN IN SUPPORT OF TRAWLERS. BOTH ARE EVALUATED AS SUNK. NO ANNOUNCEMENT HAS BEEN MADE BY ADEN OR MOSCOW."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="INTERCEPTED TRANSMISSIONS INDICATE TWO TORPEDO BOATS AT SEA WERE ORDERED TO SUPPORT TRAWLERS. BOTH ARE EVALUATED AS SUNK. NO ANNOUNCEMENT HAS BEEN MADE BY ADEN OR MOSCOW."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatsAttacked].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatsAttacked].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS SAILED ADEN IN SUPPORT OF TRAWLERS AND ATTACKED YOUR UNITS. BOTH HAVE RETURNED TO PORT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS AT SEA WERE ORDERED TO SUPPORT TRAWLERS AND ATTACKED YOUR UNITS. BOTH HAVE RETURNED TO PORT."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Bool}" Value="True"/>
@@ -120,7 +136,7 @@
 <Condition Binding="{Binding CampaignVariables[M2_BoatsAttacked].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatLost].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatLost].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS SAILED ADEN IN SUPPORT OF TRAWLERS AND ATTACKED YOUR UNITS. ONE HAS RETURNED TO PORT AND THE OTHER IS EVALUATED AS SUNK."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS AT SEA WERE ORDERED TO SUPPORT TRAWLERS AND ATTACKED YOUR UNITS. ONE HAS RETURNED TO PORT AND THE OTHER IS EVALUATED AS SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Bool}" Value="True"/>
@@ -128,13 +144,13 @@
 <Condition Binding="{Binding CampaignVariables[M2_BoatsAttacked].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatsSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatsSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS SAILED ADEN IN SUPPORT OF TRAWLERS AND ATTACKED YOUR UNITS. BOTH ARE EVALUATED AS SUNK. NO ANNOUNCEMENT HAS BEEN MADE BY ADEN OR MOSCOW."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS AT SEA WERE ORDERED TO SUPPORT TRAWLERS AND ATTACKED YOUR UNITS. BOTH ARE EVALUATED AS SUNK. NO ANNOUNCEMENT HAS BEEN MADE BY ADEN OR MOSCOW."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatsFirst].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatsFirst].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS SAILED ADEN IN SUPPORT OF TRAWLERS AND WERE TAKEN UNDER FIRE BY YOUR UNITS BEFORE THEY HAD ATTACKED. BOTH HAVE RETURNED TO PORT. THIS ACTION WAS NOT AUTHORIZED BY REF. FORWARD FULL REPORT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS AT SEA WERE ORDERED TO SUPPORT TRAWLERS AND WERE TAKEN UNDER FIRE BY YOUR UNITS BEFORE THEY HAD ATTACKED. BOTH HAVE RETURNED TO PORT. THIS ACTION WAS NOT AUTHORIZED BY REF. FORWARD FULL REPORT."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Bool}" Value="True"/>
@@ -142,7 +158,7 @@
 <Condition Binding="{Binding CampaignVariables[M2_BoatsFirst].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatLost].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatLost].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS SAILED ADEN IN SUPPORT OF TRAWLERS AND WERE TAKEN UNDER FIRE BY YOUR UNITS BEFORE THEY HAD ATTACKED. ONE HAS RETURNED TO PORT AND THE OTHER IS EVALUATED AS SUNK. THIS ACTION WAS NOT AUTHORIZED BY REF. FORWARD FULL REPORT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS AT SEA WERE ORDERED TO SUPPORT TRAWLERS AND WERE TAKEN UNDER FIRE BY YOUR UNITS BEFORE THEY HAD ATTACKED. ONE HAS RETURNED TO PORT AND THE OTHER IS EVALUATED AS SUNK. THIS ACTION WAS NOT AUTHORIZED BY REF. FORWARD FULL REPORT."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_Alarm].Bool}" Value="True"/>
@@ -150,9 +166,43 @@
 <Condition Binding="{Binding CampaignVariables[M2_BoatsFirst].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatsSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M2_BoatsSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS SAILED ADEN IN SUPPORT OF TRAWLERS AND WERE TAKEN UNDER FIRE BY YOUR UNITS BEFORE THEY HAD ATTACKED. BOTH ARE EVALUATED AS SUNK. NO ANNOUNCEMENT HAS BEEN MADE BY ADEN OR MOSCOW. THIS ACTION WAS NOT AUTHORIZED BY REF. FORWARD FULL REPORT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="TWO TORPEDO BOATS AT SEA WERE ORDERED TO SUPPORT TRAWLERS AND WERE TAKEN UNDER FIRE BY YOUR UNITS BEFORE THEY HAD ATTACKED. BOTH ARE EVALUATED AS SUNK. NO ANNOUNCEMENT HAS BEEN MADE BY ADEN OR MOSCOW. THIS ACTION WAS NOT AUTHORIZED BY REF. FORWARD FULL REPORT."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="5. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="NO AIRCRAFT FROM ADEN APPROACHED YOUR UNITS."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M2_Jets].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_Jets].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_JetsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_JetsLost].Number}" Value="0"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR SOUTH YEMEN MIG-21 AIRCRAFT WERE SENT AGAINST YOUR UNITS. NONE WAS SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M2_Jets].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_Jets].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_JetsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_JetsLost].Number}" Value="1"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR SOUTH YEMEN MIG-21 AIRCRAFT WERE SENT AGAINST YOUR UNITS. ONE WAS SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M2_Jets].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_Jets].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_JetsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_JetsLost].Number}" Value="2"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR SOUTH YEMEN MIG-21 AIRCRAFT WERE SENT AGAINST YOUR UNITS. TWO WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M2_Jets].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_Jets].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_JetsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_JetsLost].Number}" Value="3"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR SOUTH YEMEN MIG-21 AIRCRAFT WERE SENT AGAINST YOUR UNITS. THREE WERE SHOT DOWN."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M2_Jets].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_Jets].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_JetsLost].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M2_JetsLost].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR SOUTH YEMEN MIG-21 AIRCRAFT WERE SENT AGAINST YOUR UNITS. ALL FOUR WERE SHOT DOWN."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="6. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="REPORT YOUR LOSSES BY SEPARATE MESSAGE."/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
@@ -240,7 +290,7 @@
 <Condition Binding="{Binding CampaignVariables[US_ShipsLost].Number}" Value="8"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF EIGHT U.S. SHIPS IS CONFIRMED. SURVIVORS WILL BE LANDED AT BERBERA. NO ANNOUNCEMENT WILL BE MADE UNTIL NEXT OF KIN HAVE BEEN NOTIFIED."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
-<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="6. (S) NEXT SHIP CONCERNED IS MV SEA VENTURE, PANAMANIAN FLAG WITH AMERICAN CREW OF ELEVEN, WHICH SAILED SUEZ 5 OCT AND IS ESTIMATED OFF ADEN 9 OCT. MASTER HAS BEEN INSTRUCTED TO REPORT HIS POSITION TO OWNERS EVERY SIX HOURS."/></TextBlock>
-<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="7. (S) FOR CTG 109.4:"/><LineBreak/><Run Text="A. REARM AT BERBERA, SOMALIA, WHERE AMMUNITION AND REPLACEMENT HELICOPTERS ARRIVED BY AIR 5 OCT. A REPAIR PARTY WAS SENT WITH THEM AND WILL ASSIST UNITS IN ACCOMPLISHING REPAIRS."/><LineBreak/><Run Text="B. SAIL IN SUFFICIENT TIME TO BE SOUTH OF ADEN PRIOR TO HER ARRIVAL."/><LineBreak/><Run Text="C. SEA VENTURE WILL NOT BE REFERRED TO BY NAME ON UNCOVERED CIRCUITS."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="7. (S) NEXT SHIP CONCERNED IS MV SEA VENTURE, PANAMANIAN FLAG WITH AMERICAN CREW OF ELEVEN, WHICH SAILED SUEZ 5 OCT AND IS ESTIMATED OFF ADEN 9 OCT. MASTER HAS BEEN INSTRUCTED TO REPORT HIS POSITION TO OWNERS EVERY SIX HOURS."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="8. (S) FOR CTG 109.4:"/><LineBreak/><Run Text="A. REARM AT BERBERA, SOMALIA, WHERE AMMUNITION AND REPLACEMENT HELICOPTERS ARRIVED BY AIR 5 OCT. A REPAIR PARTY WAS SENT WITH THEM AND WILL ASSIST UNITS IN ACCOMPLISHING REPAIRS."/><LineBreak/><Run Text="B. SAIL IN SUFFICIENT TIME TO BE SOUTH OF ADEN PRIOR TO HER ARRIVAL."/><LineBreak/><Run Text="C. SEA VENTURE WILL NOT BE REFERRED TO BY NAME ON UNCOVERED CIRCUITS."/></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>
 </StackPanel></Border></ScrollViewer>

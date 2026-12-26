@@ -5,7 +5,7 @@
 <TextBlock Text="NAVAL MESSAGE" FontFamily="Arial Narrow Bold" FontSize="26" FontWeight="Bold"/>
 <Rectangle HorizontalAlignment="Stretch" Height="1" Fill="Black" Margin="0,4,0,12"/>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="O 171200Z OCT 85"/><LineBreak/><Run Text="FM   COMIDEASTFOR"/><LineBreak/><Run Text="TO   CTG 109.4"/><LineBreak/><Run Text="INFO JCS WASHINGTON DC"/><LineBreak/><Run Text="     USCINCCENT MACDILL AFB FL"/><LineBreak/><Run Text="     USNS KILAUEA"/><LineBreak/><Run Text="BT"/><LineBreak/><Run Text="SECRET"/></TextBlock>
-<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: PASSAGE OF BAB EL MANDEB (S)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 160900Z OCT 85 WHICH DIRECTS PASSAGE BY MAHAN AND CAPE LOOKOUT"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: PASSAGE OF BAB EL MANDEB (S)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 160900Z OCT 85 WHICH DIRECTS PASSAGE BY MAHAN AND SANTA BARBARA"/></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="1. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="MAHAN DID NOT COMPLETE PASSAGE OF BAB EL MANDEB BEFORE DAYLIGHT 17 OCT AND IS RETURNING NORTH. A SECOND ATTEMPT IS NOT CONTEMPLATED. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM WILL BE CONDUCTED IN MEDITERRANEAN."/>
 <Style.Triggers>
@@ -23,16 +23,16 @@
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF MAHAN NIGHT OF 16 OCT IS CONFIRMED. FRENCH SHIPS AND AIRCRAFT ARE CONTINUING SEARCH FOR SURVIVORS, WHO WILL BE LANDED AT DJIBOUTI. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS CANCELLED. POSITION OF THE WRECK WILL BE TREATED AS SECRET."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
-<Setter Property="Text" Value="CAPE LOOKOUT DID NOT COMPLETE PASSAGE AND HAS BEEN ORDERED BACK TO SUEZ. MISSILES AND EQUIPMENT ABOARD HER WILL NOT BE AVAILABLE TO YOU."/>
+<Setter Property="Text" Value="SANTA BARBARA DID NOT COMPLETE PASSAGE AND HAS BEEN ORDERED BACK TO SUEZ. MISSILES AND EQUIPMENT ABOARD HER WILL NOT BE AVAILABLE TO YOU."/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_LateUnlocked].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[A_LateUnlocked].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="CAPE LOOKOUT COMPLETED PASSAGE WITH HER CARGO AND TECHNICAL TEAM AND IS ESTIMATED TO MEET USNS KILAUEA 19 OCT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SANTA BARBARA COMPLETED PASSAGE WITH HER CARGO AND TECHNICAL TEAM AND IS ESTIMATED TO MEET USNS KILAUEA 19 OCT."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_FreighterSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[A_FreighterSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="CAPE LOOKOUT WAS SUNK NIGHT OF 16 OCT WITH HER CARGO. SEARCH FOR HER CREW AND FOR THE NAVSEA TECHNICAL TEAM IS CONTINUING. MISSILES AND EQUIPMENT ABOARD HER CANNOT BE REPLACED IN TIME TO BE OF USE TO YOU."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SANTA BARBARA WAS SUNK NIGHT OF 16 OCT WITH HER CARGO. SEARCH FOR HER CREW AND FOR THE NAVSEA TECHNICAL TEAM IS CONTINUING. MISSILES AND EQUIPMENT ABOARD HER CANNOT BE REPLACED IN TIME TO BE OF USE TO YOU."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="THERE IS NO INDICATION THAT MAHAN WAS IDENTIFIED BY PERIM GARRISON. NO FIRE WAS EXCHANGED."/>
