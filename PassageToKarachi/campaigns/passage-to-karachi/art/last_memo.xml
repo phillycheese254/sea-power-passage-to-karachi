@@ -149,10 +149,6 @@
 <Condition Binding="{Binding CampaignVariables[M3_AtAden].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M3_AtAden].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="Soviet photographs of the captured cargo have been widely published. The intelligence committees of both houses have asked who authorized the shipments. We have offered to testify in closed session."/></MultiDataTrigger>
-<MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[M5_Captured].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Captured].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="Soviet photographs of the captured cargo have been widely published. The intelligence committees of both houses have asked who authorized the shipments. We have offered to testify in closed session."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value=" "/>
 <Style.Triggers>

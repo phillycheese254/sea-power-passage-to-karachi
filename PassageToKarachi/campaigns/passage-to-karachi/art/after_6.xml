@@ -1749,7 +1749,7 @@
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="COMTE DE GRASSE WAS SUNK."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="DESTROYER ASSIGNED TO FIRE TOMAHAWK MISSILES WAS SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
@@ -1763,7 +1763,7 @@
 <Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. COMTE DE GRASSE WAS SUNK."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. DESTROYER ASSIGNED TO FIRE TOMAHAWK MISSILES WAS SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
@@ -1775,7 +1775,7 @@
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="COMTE DE GRASSE WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="DESTROYER ASSIGNED TO FIRE TOMAHAWK MISSILES WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
@@ -1787,7 +1787,7 @@
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="COMTE DE GRASSE WAS SUNK. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="DESTROYER ASSIGNED TO FIRE TOMAHAWK MISSILES WAS SUNK. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
@@ -1801,7 +1801,7 @@
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_SubSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. COMTE DE GRASSE WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. DESTROYER ASSIGNED TO FIRE TOMAHAWK MISSILES WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
@@ -1809,7 +1809,7 @@
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. COMTE DE GRASSE WAS SUNK. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. DESTROYER ASSIGNED TO FIRE TOMAHAWK MISSILES WAS SUNK. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
@@ -1825,7 +1825,7 @@
 <Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="COMTE DE GRASSE WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="DESTROYER ASSIGNED TO FIRE TOMAHAWK MISSILES WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_MahanSunk].Bool}" Value="True"/>
@@ -1835,18 +1835,18 @@
 <Condition Binding="{Binding CampaignVariables[M6_SubSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_CivilianSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. COMTE DE GRASSE WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. DESTROYER ASSIGNED TO FIRE TOMAHAWK MISSILES WAS SUNK. ONE SOVIET SUBMARINE WAS SUNK SOUTH OF LAUNCH AREA. A CIVILIAN VESSEL NOT CONNECTED WITH THE OPERATION WAS ALSO SUNK."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (TS) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="AMMUNITION SHIP HAS ARRIVED."/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[M5_Through].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Through].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Beaten].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Beaten].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="SHIPS OF SEVENTH FLEET AND AMMUNITION SHIP HAVE ARRIVED."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[M5_Sunk].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Sunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Clear].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Clear].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="SHIPS OF SEVENTH FLEET AND AMMUNITION SHIP HAVE ARRIVED."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="REARM, COMPLETE REPAIRS AND REPORT WHEN READY FOR SEA."/>

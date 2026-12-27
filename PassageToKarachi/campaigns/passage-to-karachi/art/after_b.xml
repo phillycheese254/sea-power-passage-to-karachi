@@ -27,6 +27,12 @@
 <Condition Binding="{Binding CampaignVariables[B_Ashore].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[B_Ashore].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="CAVALLA HAS NOT REPORTED SINCE NIGHT OF 17 OCT AND IS PRESUMED LOST WITH ALL HANDS. PARTY HAD ALREADY BEEN LANDED AND IS PRESUMED CAPTURED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Back].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Back].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="CAVALLA RECOVERED THE PARTY NIGHT OF 17 OCT BUT HAS NOT REPORTED SINCE AND IS PRESUMED LOST WITH ALL HANDS, INCLUDING THE PARTY."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (TS) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="NO DEVICE WAS PLACED ON THE TELEPHONE CABLE. YOUR INFORMATION ON SOVIET MOVEMENTS WILL BE LIMITED TO THAT AVAILABLE FROM OTHER SOURCES."/>
@@ -48,7 +54,7 @@
 <Condition Binding="{Binding CampaignVariables[B_Ashore].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[B_Found].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[B_Found].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO CHARGE WAS PLACED BECAUSE THE HARBOR HAD BEEN ALERTED. VLADIVOSTOK AND TALLINN ARE BOTH EXPECTED TO SAIL WITH THE DETACHMENT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="NO CHARGE HAD BEEN PLACED BEFORE THE PARTY LEFT AND THE HARBOR IS ON ALERT. VLADIVOSTOK AND TALLINN ARE BOTH EXPECTED TO SAIL WITH THE DETACHMENT."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[B_Charge].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[B_Charge].Bool}" Value="True"/>
@@ -93,6 +99,18 @@
 <Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="3"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="4"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="5"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="6"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="A MERCHANT SHIP WAS ALSO SUNK. HER FLAG IS BEING ESTABLISHED."/></MultiDataTrigger>
@@ -114,6 +132,24 @@
 <Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="THREE SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES. A MERCHANT SHIP WAS ALSO SUNK. HER FLAG IS BEING ESTABLISHED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="4"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FOUR SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES. A MERCHANT SHIP WAS ALSO SUNK. HER FLAG IS BEING ESTABLISHED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="5"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="FIVE SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES. A MERCHANT SHIP WAS ALSO SUNK. HER FLAG IS BEING ESTABLISHED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_PatrolsSunk].Number}" Value="6"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CivilianSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX SOVIET PATROL SHIPS WERE SUNK IN THE APPROACHES. A MERCHANT SHIP WAS ALSO SUNK. HER FLAG IS BEING ESTABLISHED."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="5. (TS) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="NO STATEMENT HAS BEEN MADE BY MOSCOW."/>
@@ -146,6 +182,14 @@
 <Condition Binding="{Binding CampaignVariables[B_Exposed].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[B_Exposed].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="MOSCOW ANNOUNCED TODAY THAT A U.S. SUBMARINE HAD BEEN SUNK NEAR VLADIVOSTOK AND THAT A GROUP OF SABOTEURS LANDED FROM HER HAD BEEN CAPTURED. U.S. GOVERNMENT HAS DENIED KNOWLEDGE OF THE OPERATION. CRUISER ADMIRAL FOKIN IS NOW REPORTED PREPARING TO SAIL WITH THE DETACHMENT."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_CavallaSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Back].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Back].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[B_Exposed].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MOSCOW ANNOUNCED TODAY THAT A U.S. SUBMARINE HAD BEEN SUNK IN SOVIET TERRITORIAL WATERS NEAR VLADIVOSTOK. U.S. GOVERNMENT HAS DENIED KNOWLEDGE OF THE OPERATION. CRUISER ADMIRAL FOKIN IS NOW REPORTED PREPARING TO SAIL WITH THE DETACHMENT."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="6. (TS) FOR CTG 109.4:"/><LineBreak/><Run Text="A. SOVIET CRUISER DETACHMENT IS ESTIMATED TO REACH ARABIAN SEA IN FIRST DAYS OF NOVEMBER."/><LineBreak/><Run Text="B. THIS OPERATION WILL NOT BE DISCUSSED WITH PERSONNEL WHO DO NOT REQUIRE KNOWLEDGE OF IT."/></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>

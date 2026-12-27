@@ -5,34 +5,25 @@
 <TextBlock Text="NAVAL MESSAGE" FontFamily="Arial Narrow Bold" FontSize="26" FontWeight="Bold"/>
 <Rectangle HorizontalAlignment="Stretch" Height="1" Fill="Black" Margin="0,4,0,12"/>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="O 261300Z OCT 85"/><LineBreak/><Run Text="FM   COMIDEASTFOR"/><LineBreak/><Run Text="TO   CTG 109.4"/><LineBreak/><Run Text="INFO JCS WASHINGTON DC"/><LineBreak/><Run Text="     USCINCCENT MACDILL AFB FL"/><LineBreak/><Run Text="     CINCPACFLT PEARL HARBOR HI"/><LineBreak/><Run Text="BT"/><LineBreak/><Run Text="SECRET"/></TextBlock>
-<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: MV DONA PAZ (S)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 241400Z OCT 85 WHICH DIRECTS PROTECTION OF DONA PAZ"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: ACTION OFF MASIRAH 25 OCT (S)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 241400Z OCT 85 WHICH DIRECTS MOVEMENT TO PATROL AREA"/></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="1. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
-<Setter Property="Text" Value="THIS COMMAND HAS NO CONFIRMED REPORT OF PRESENT POSITION OR CONDITION OF DONA PAZ."/>
+<Setter Property="Text" Value="THIS COMMAND HAS NO CONFIRMED REPORT OF RESULT OF ACTION."/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[M5_Through].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Through].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="DONA PAZ IS CLEAR OF SOVIET FORCES AND IS ESTIMATED KARACHI 27 OCT. HER CREW IS SAFE AND HER CARGO IS INTACT."/></MultiDataTrigger>
+<Condition Binding="{Binding CampaignVariables[M5_Beaten].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Beaten].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SOVIET ATTACK ON YOUR UNITS HAS FAILED. REMAINING SOVIET SHIPS WERE LAST REPORTED ON COURSE FOR SOCOTRA."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[M5_Through].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Through].Bool}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Boarded].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Boarded].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="DONA PAZ WAS BOARDED BY SOVIETS 25 OCT AND RECOVERED BY YOUR UNITS. SHE IS ESTIMATED KARACHI 27 OCT. HER CREW IS SAFE. PARTY FROM YOUR UNITS WILL REMAIN ABOARD UNTIL ARRIVAL."/></MultiDataTrigger>
+<Condition Binding="{Binding CampaignVariables[M5_Clear].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Clear].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="YOUR UNITS ARE CLEAR OF SOVIET FORCE. SOVIET SHIPS REMAIN IN ARABIAN SEA AND ARE ASSUMED TO BE LOOKING FOR YOU."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value=" "/>
+<Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[M5_Sunk].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Sunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="DONA PAZ SANK 25 OCT WITH HER CARGO. SEARCH FOR HER CREW IS CONTINUING."/></MultiDataTrigger>
-<MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[M5_Sunk].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Sunk].Bool}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Boarded].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Boarded].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="DONA PAZ SANK 25 OCT WITH HER CARGO AFTER SHE HAD BEEN BOARDED BY SOVIETS. SEARCH FOR HER CREW IS CONTINUING."/></MultiDataTrigger>
-<MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[M5_Captured].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Captured].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="DONA PAZ WAS BOARDED BY SOVIETS 25 OCT AND IS UNDER THEIR CONTROL WITH HER CREW ABOARD. SHE IS ESTIMATED ADEN 28 OCT."/></MultiDataTrigger>
+<Condition Binding="{Binding CampaignVariables[M5_SpotterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_SpotterSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SOVIET INTELLIGENCE TRAWLER WAS SUNK."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV BOTH REMAIN AFLOAT."/>
@@ -60,7 +51,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="False"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="2"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV BOTH REMAIN AFLOAT. TWO OTHER SOVIET WARSHIPS WERE SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV BOTH REMAIN AFLOAT. TWO OTHER SOVIET WARSHIPS WERE SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Bool}" Value="False"/>
@@ -68,7 +59,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="False"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="3"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV BOTH REMAIN AFLOAT. THREE OTHER SOVIET WARSHIPS WERE SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV BOTH REMAIN AFLOAT. THREE OTHER SOVIET WARSHIPS WERE SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Bool}" Value="False"/>
@@ -84,7 +75,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="1"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="ADMIRAL SPIRIDONOV IS EVALUATED AS SUNK. OSMOTRITELNY REMAINS AFLOAT. ONE OTHER SOVIET WARSHIP WAS SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ADMIRAL SPIRIDONOV IS EVALUATED AS SUNK. OSMOTRITELNY REMAINS AFLOAT. ONE OTHER SOVIET WARSHIP WAS SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Bool}" Value="False"/>
@@ -92,7 +83,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="2"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="ADMIRAL SPIRIDONOV IS EVALUATED AS SUNK. OSMOTRITELNY REMAINS AFLOAT. TWO OTHER SOVIET WARSHIPS WERE SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ADMIRAL SPIRIDONOV IS EVALUATED AS SUNK. OSMOTRITELNY REMAINS AFLOAT. TWO OTHER SOVIET WARSHIPS WERE SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Bool}" Value="False"/>
@@ -100,7 +91,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="3"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="ADMIRAL SPIRIDONOV IS EVALUATED AS SUNK. OSMOTRITELNY REMAINS AFLOAT. THREE OTHER SOVIET WARSHIPS WERE SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ADMIRAL SPIRIDONOV IS EVALUATED AS SUNK. OSMOTRITELNY REMAINS AFLOAT. THREE OTHER SOVIET WARSHIPS WERE SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Bool}" Value="True"/>
@@ -116,7 +107,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="False"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="1"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY IS EVALUATED AS SUNK. ADMIRAL SPIRIDONOV REMAINS AFLOAT. ONE OTHER SOVIET WARSHIP WAS SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY IS EVALUATED AS SUNK. ADMIRAL SPIRIDONOV REMAINS AFLOAT. ONE OTHER SOVIET WARSHIP WAS SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Bool}" Value="True"/>
@@ -124,7 +115,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="False"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="2"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY IS EVALUATED AS SUNK. ADMIRAL SPIRIDONOV REMAINS AFLOAT. TWO OTHER SOVIET WARSHIPS WERE SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY IS EVALUATED AS SUNK. ADMIRAL SPIRIDONOV REMAINS AFLOAT. TWO OTHER SOVIET WARSHIPS WERE SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Bool}" Value="True"/>
@@ -132,7 +123,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="False"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="3"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY IS EVALUATED AS SUNK. ADMIRAL SPIRIDONOV REMAINS AFLOAT. THREE OTHER SOVIET WARSHIPS WERE SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY IS EVALUATED AS SUNK. ADMIRAL SPIRIDONOV REMAINS AFLOAT. THREE OTHER SOVIET WARSHIPS WERE SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Bool}" Value="True"/>
@@ -140,7 +131,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="0"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV ARE BOTH EVALUATED AS SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV ARE BOTH EVALUATED AS SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Bool}" Value="True"/>
@@ -148,7 +139,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="1"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV ARE BOTH EVALUATED AS SUNK. ONE OTHER SOVIET WARSHIP WAS SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV ARE BOTH EVALUATED AS SUNK. ONE OTHER SOVIET WARSHIP WAS SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Bool}" Value="True"/>
@@ -156,7 +147,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="2"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV ARE BOTH EVALUATED AS SUNK. TWO OTHER SOVIET WARSHIPS WERE SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV ARE BOTH EVALUATED AS SUNK. TWO OTHER SOVIET WARSHIPS WERE SUNK."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OsmSunk].Bool}" Value="True"/>
@@ -164,7 +155,7 @@
 <Condition Binding="{Binding CampaignVariables[M5_SpirSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_OthersSunk].Number}" Value="3"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV ARE BOTH EVALUATED AS SUNK. THREE OTHER SOVIET WARSHIPS WERE SUNK. SOVIET FORCE HAS BROKEN OFF THE ACTION."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="OSMOTRITELNY AND ADMIRAL SPIRIDONOV ARE BOTH EVALUATED AS SUNK. THREE OTHER SOVIET WARSHIPS WERE SUNK."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run><Run Text=" "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value=" "/>
 <Style.Triggers>
@@ -290,29 +281,49 @@
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_CivilianSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_CivilianSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="A MERCHANT SHIP NOT CONNECTED WITH THE PASSAGE WAS ALSO SUNK."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A MERCHANT VESSEL NOT CONNECTED WITH THE ACTION WAS ALSO SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_FreighterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_FreighterSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="OWNERS OF LEVANTO HAVE ANNOUNCED THAT SHE WAS LOST 20 OCT AFTER AN ENGINE ROOM EXPLOSION. NO OTHER STATEMENT WILL BE MADE."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M5_MahanSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_MahanSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_CivilianSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M5_CivilianSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. A MERCHANT SHIP NOT CONNECTED WITH THE PASSAGE WAS ALSO SUNK."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. A MERCHANT VESSEL NOT CONNECTED WITH THE ACTION WAS ALSO SUNK."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M5_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_MahanSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_FreighterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_FreighterSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. OWNERS OF LEVANTO HAVE ANNOUNCED THAT SHE WAS LOST 20 OCT AFTER AN ENGINE ROOM EXPLOSION. NO OTHER STATEMENT WILL BE MADE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M5_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_CivilianSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_FreighterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_FreighterSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A MERCHANT VESSEL NOT CONNECTED WITH THE ACTION WAS ALSO SUNK. OWNERS OF LEVANTO HAVE ANNOUNCED THAT SHE WAS LOST 20 OCT AFTER AN ENGINE ROOM EXPLOSION. NO OTHER STATEMENT WILL BE MADE."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M5_MahanSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_MahanSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_CivilianSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_CivilianSunk].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_FreighterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_FreighterSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET. A MERCHANT VESSEL NOT CONNECTED WITH THE ACTION WAS ALSO SUNK. OWNERS OF LEVANTO HAVE ANNOUNCED THAT SHE WAS LOST 20 OCT AFTER AN ENGINE ROOM EXPLOSION. NO OTHER STATEMENT WILL BE MADE."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="4. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="NO DECISION HAS BEEN RECEIVED ON ADDITIONAL SHIPS OF SEVENTH FLEET. REMAIN IN ARABIAN SEA."/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[M5_Through].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Through].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Beaten].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Beaten].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="WASHINGTON HAS RELEASED ALL SHIPS OF SEVENTH FLEET HELD IN INDIAN OCEAN. REMAIN IN ARABIAN SEA, WHERE THEY WILL JOIN YOU 28 OCT WITH AN AMMUNITION SHIP."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[M5_Sunk].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Sunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="WASHINGTON HAS RELEASED HALF THE SHIPS OF SEVENTH FLEET HELD IN INDIAN OCEAN. REMAIN IN ARABIAN SEA, WHERE THEY WILL JOIN YOU 28 OCT WITH AN AMMUNITION SHIP. MOSCOW HAS ANNOUNCED THAT DONA PAZ WAS DESTROYED BY EXPLOSION OF ARMS ABOARD HER."/></MultiDataTrigger>
-<MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[M5_Captured].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[M5_Captured].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="MOSCOW HAS ANNOUNCED THAT DONA PAZ WAS STOPPED WITH U.S. ARMS ABOARD WHILE UNDER ESCORT BY U.S. WARSHIPS, AND HAS INVITED PRESS TO ADEN TO SEE HER CARGO. WASHINGTON HAS ORDERED SHIPS OF SEVENTH FLEET HELD IN INDIAN OCEAN BACK TO SUBIC BAY. REMAIN IN ARABIAN SEA, WHERE THEIR AMMUNITION SHIP WILL JOIN YOU 28 OCT."/></MultiDataTrigger>
+<Condition Binding="{Binding CampaignVariables[M5_Clear].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M5_Clear].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="WASHINGTON HAS RELEASED HALF THE SHIPS OF SEVENTH FLEET HELD IN INDIAN OCEAN. REMAIN IN ARABIAN SEA, WHERE THEY WILL JOIN YOU 28 OCT WITH AN AMMUNITION SHIP."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>
 </StackPanel></Border></ScrollViewer>

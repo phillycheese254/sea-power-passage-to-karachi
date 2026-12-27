@@ -10,9 +10,9 @@
 <TextBlock Canvas.Left="617" Canvas.Top="335" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.HostileColour}" Text="Sea Venture and escort, 1400Z"/>
 <Path Data="M 727,245 L 734,246 L 741,248 L 748,251 L 754,255 L 759,260 L 763,266 L 767,273 L 769,280 L 769,287 L 769,295 L 767,302 L 763,309 L 759,315 L 754,320 L 748,324 L 741,327 L 734,329 L 727,330 L 719,329 L 712,327 L 705,324 L 699,320 L 694,315 L 690,309 L 687,302 L 685,295 L 684,287 L 685,280 L 687,273 L 690,266 L 694,260 L 699,255 L 705,251 L 712,248 L 719,246 L 727,245" Stroke="{StaticResource NTDS.HostileColour}" StrokeThickness="2" StrokeDashArray="5 4"/>
 <TextBlock Canvas.Left="617" Canvas.Top="223" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.HostileColour}" Text="Soviet 5 mile zone"/>
-<Path Data="M 644.0,519.0 A 13,13 0 1 1 670.0,519.0 A 13,13 0 1 1 644.0,519.0 Z" Stroke="Black" StrokeThickness="1.6" Fill="#80E0FF"/>
-<TextBlock Canvas.Left="637" Canvas.Top="511" Width="40" TextAlignment="Center" FontSize="12" FontWeight="Bold" Foreground="Black" Text="TG"/>
-<TextBlock Canvas.Left="547" Canvas.Top="536" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.FriendColour}" Text="{TaskForceNameCaps}"/>
+<Path Data="M 644.0,468.1 A 13,13 0 1 1 670.0,468.1 A 13,13 0 1 1 644.0,468.1 Z" Stroke="Black" StrokeThickness="1.6" Fill="#80E0FF"/>
+<TextBlock Canvas.Left="637" Canvas.Top="460" Width="40" TextAlignment="Center" FontSize="12" FontWeight="Bold" Foreground="Black" Text="TG"/>
+<TextBlock Canvas.Left="547" Canvas.Top="485" Width="220" TextAlignment="Center" FontSize="13" FontWeight="Bold" Foreground="{StaticResource NTDS.FriendColour}" Text="{TaskForceNameCaps}"/>
 <Path Data="M 313.6,83.8 L 331.6,101.8 L 313.6,119.8 L 295.6,101.8 Z" Stroke="Black" StrokeThickness="1.6" Fill="#FF8080"/>
 <Path Data="M 305.6,80.8 L 321.6,80.8" Stroke="Black" StrokeThickness="4"/>
 <Path Data="M 313.6,94.8 L 313.6,108.8" Stroke="Black" StrokeThickness="1.6"/>

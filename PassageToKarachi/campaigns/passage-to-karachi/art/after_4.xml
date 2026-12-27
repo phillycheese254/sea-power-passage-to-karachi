@@ -5,8 +5,20 @@
 <TextBlock Text="NAVAL MESSAGE" FontFamily="Arial Narrow Bold" FontSize="26" FontWeight="Bold"/>
 <Rectangle HorizontalAlignment="Stretch" Height="1" Fill="Black" Margin="0,4,0,12"/>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="O 211000Z OCT 85"/><LineBreak/><Run Text="FM   COMIDEASTFOR"/><LineBreak/><Run Text="TO   CTG 109.4"/><LineBreak/><Run Text="INFO JCS WASHINGTON DC"/><LineBreak/><Run Text="     USCINCCENT MACDILL AFB FL"/><LineBreak/><Run Text="     CINCPACFLT PEARL HARBOR HI"/><LineBreak/><Run Text="     USNS KILAUEA"/><LineBreak/><Run Text="BT"/><LineBreak/><Run Text="SECRET"/></TextBlock>
-<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: SUBMARINE SEARCH SOUTH OF KARACHI (S)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 191400Z OCT 85 WHICH DIRECTS SUBMARINE SEARCH"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: MV LEVANTO (S)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 191400Z OCT 85 WHICH DIRECTS PROTECTION OF LEVANTO"/></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="1. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="THIS COMMAND HAS NO CONFIRMED REPORT OF PRESENT POSITION OR CONDITION OF LEVANTO."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_Through].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_Through].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LEVANTO ARRIVED KARACHI NIGHT OF 20 OCT. HER CREW IS SAFE AND HER CARGO IS BEING UNLOADED."/></MultiDataTrigger>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[M4_FreighterSunk].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[M4_FreighterSunk].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LEVANTO SANK 20 OCT WITH HER CARGO. SEARCH FOR HER CREW IS CONTINUING."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="RESULTS OF SEARCH HAVE NOT BEEN REPORTED. SUBMARINES ARE CARRIED AS FOLLOWS:"/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
@@ -116,7 +128,7 @@
 <Condition Binding="{Binding CampaignVariables[M4_EchoSunk].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="C. MISSILE SUBMARINES: ONE CHARLIE CLASS AND ONE ECHO CLASS SUNK."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
-<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="NO REPORT HAS BEEN RECEIVED FROM PATROL SQUADRON."/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
@@ -162,7 +174,7 @@
 <Condition Binding="{Binding CampaignVariables[M4_P3Lost].Number}" Value="6"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="SIX P-3 AIRCRAFT WERE LOST. SEARCH FOR THEIR CREWS IS CONTINUING. NO REPLACEMENTS ARE AVAILABLE."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
-<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="4. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="REPORT YOUR LOSSES BY SEPARATE MESSAGE."/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
@@ -257,7 +269,7 @@
 <Condition Binding="{Binding CampaignVariables[Mahan_Lost].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
-<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="4. (S) SHIP CONCERNED IS MV DONA PAZ, PANAMANIAN FLAG. SHE WAS DELAYED BY MACHINERY REPAIRS AND IS NOW ESTIMATED OFF MASIRAH 25 OCT EN ROUTE KARACHI AT 14 KNOTS. TWO SOVIET DESTROYERS SAILED SOCOTRA THIS MORNING. THEIR DESTINATION IS NOT KNOWN."/></TextBlock>
-<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="5. (S) FOR CTG 109.4:"/><LineBreak/><Run Text="A. REARM FROM USNS KILAUEA AND COMPLETE SUCH REPAIRS AS CAN BE MADE AT SEA."/><LineBreak/><Run Text="B. KILAUEA WILL DEPART ON COMPLETION. NO FURTHER REARMING IS EXPECTED BEFORE END OF MONTH."/><LineBreak/><Run Text="C. BE PREPARED TO PROTECT DONA PAZ. FURTHER ORDERS WILL BE ISSUED BY SEPARATE MESSAGE."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="5. (S) TWO SOVIET DESTROYERS SAILED SOCOTRA THIS MORNING. THEIR DESTINATION IS NOT KNOWN. A SOVIET INTELLIGENCE TRAWLER HAS BEEN SIGHTED NEAR YOUR UNITS. NO FURTHER SHIP WILL SAIL FOR KARACHI BEFORE END OF MONTH."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="6. (S) FOR CTG 109.4:"/><LineBreak/><Run Text="A. REARM FROM USNS KILAUEA AND COMPLETE SUCH REPAIRS AS CAN BE MADE AT SEA."/><LineBreak/><Run Text="B. KILAUEA WILL DEPART ON COMPLETION. NO FURTHER REARMING IS EXPECTED BEFORE END OF MONTH."/><LineBreak/><Run Text="C. PREPARE TO PROCEED TO PATROL AREA OFF MASIRAH. FURTHER ORDERS WILL BE ISSUED BY SEPARATE MESSAGE."/></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>
 </StackPanel></Border></ScrollViewer>

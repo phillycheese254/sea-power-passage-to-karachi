@@ -20,7 +20,7 @@ After an update, start a new campaign. Saves from an older version may not work.
 
 ## Changes to the game's own files
 
-The mod makes the RIM-67C available from 1983 instead of 1986. This applies everywhere in the game while the mod is on. The F-111F, a minelaying trawler and two versions of a stock freighter, one of them on fire, are added as new units.
+The mod makes the RIM-67C available from 1983 instead of 1986. This applies everywhere in the game while the mod is on. The F-111F, a minelaying trawler and two versions of a stock freighter, one of them on fire, are added as new units. The F-4E gets one more squadron, the 70th TFS.
 
 ## Fiction
 

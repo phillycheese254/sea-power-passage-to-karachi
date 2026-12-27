@@ -127,7 +127,7 @@
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="ANY INQUIRY CONCERNING COMTE DE GRASSE WILL BE REFERRED TO THIS COMMAND WITHOUT COMMENT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="ANY INQUIRY CONCERNING DESTROYER LOST OFF PAKISTAN WILL BE REFERRED TO THIS COMMAND WITHOUT COMMENT."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_MahanSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[A_MahanSunk].Bool}" Value="True"/>
@@ -139,13 +139,13 @@
 <Condition Binding="{Binding CampaignVariables[A_MahanSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN, LOST 16 OCT, HAD NOT JOINED TASK GROUP AND IS NOT INCLUDED. ANY INQUIRY CONCERNING COMTE DE GRASSE WILL BE REFERRED TO THIS COMMAND WITHOUT COMMENT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN, LOST 16 OCT, HAD NOT JOINED TASK GROUP AND IS NOT INCLUDED. ANY INQUIRY CONCERNING DESTROYER LOST OFF PAKISTAN WILL BE REFERRED TO THIS COMMAND WITHOUT COMMENT."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_FreighterSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[A_FreighterSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SANTA BARBARA OFF PERIM IS BEING REPORTED SEPARATELY BY SIXTH FLEET. ANY INQUIRY CONCERNING COMTE DE GRASSE WILL BE REFERRED TO THIS COMMAND WITHOUT COMMENT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF SANTA BARBARA OFF PERIM IS BEING REPORTED SEPARATELY BY SIXTH FLEET. ANY INQUIRY CONCERNING DESTROYER LOST OFF PAKISTAN WILL BE REFERRED TO THIS COMMAND WITHOUT COMMENT."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_MahanSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[A_MahanSunk].Bool}" Value="True"/>
@@ -153,7 +153,7 @@
 <Condition Binding="{Binding CampaignVariables[A_FreighterSunk].Bool}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[M6_ShooterSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN, LOST 16 OCT, HAD NOT JOINED TASK GROUP AND IS NOT INCLUDED. LOSS OF SANTA BARBARA OFF PERIM IS BEING REPORTED SEPARATELY BY SIXTH FLEET. ANY INQUIRY CONCERNING COMTE DE GRASSE WILL BE REFERRED TO THIS COMMAND WITHOUT COMMENT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN, LOST 16 OCT, HAD NOT JOINED TASK GROUP AND IS NOT INCLUDED. LOSS OF SANTA BARBARA OFF PERIM IS BEING REPORTED SEPARATELY BY SIXTH FLEET. ANY INQUIRY CONCERNING DESTROYER LOST OFF PAKISTAN WILL BE REFERRED TO THIS COMMAND WITHOUT COMMENT."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (S) FOLLOWING APPLIES TO RECORDS AND PUBLIC AFFAIRS:"/><LineBreak/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="A. DECK LOGS AND TRACK CHARTS FOR PERIOD 26 SEP TO 3 NOV WILL BE FORWARDED TO THIS COMMAND BY OFFICER COURIER. COPIES WILL NOT BE RETAINED ABOARD."/>

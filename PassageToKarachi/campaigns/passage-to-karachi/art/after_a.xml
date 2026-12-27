@@ -10,8 +10,8 @@
 <Setter Property="Text" Value="MAHAN DID NOT COMPLETE PASSAGE OF BAB EL MANDEB BEFORE DAYLIGHT 17 OCT AND IS RETURNING NORTH. A SECOND ATTEMPT IS NOT CONTEMPLATED. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM WILL BE CONDUCTED IN MEDITERRANEAN."/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[A_MahanJoined].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[A_MahanJoined].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[Mahan_InForce].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[Mahan_InForce].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN COMPLETED PASSAGE OF BAB EL MANDEB NIGHT OF 16 OCT AND IS ESTIMATED TO JOIN YOU 20 OCT. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM WILL BE CONDUCTED AS PLANNED."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_Shots].Exists}" Value="True"/>
@@ -28,7 +28,7 @@
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_LateUnlocked].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[A_LateUnlocked].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="SANTA BARBARA COMPLETED PASSAGE WITH HER CARGO AND TECHNICAL TEAM AND IS ESTIMATED TO MEET USNS KILAUEA 19 OCT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SANTA BARBARA COMPLETED PASSAGE WITH HER CARGO AND TECHNICAL TEAM AND IS ESTIMATED TO MEET YOU 19 OCT."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_FreighterSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[A_FreighterSunk].Bool}" Value="True"/>
@@ -48,7 +48,7 @@
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_Shots].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[A_Shots].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="PERIM GARRISON IDENTIFIED MAHAN, ORDERED HER OUT OF THE WATERS IT CLAIMS AND OPENED FIRE WHEN SHE HAD NOT LEFT AFTER TEN MINUTES. PARA 7B OF REF DIRECTED THAT PASSAGE NOT BE PRESSED AGAINST OPPOSITION. AN INQUIRY HAS BEEN ORDERED."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="PERIM GARRISON IDENTIFIED MAHAN, ORDERED HER OUT OF THE WATERS IT CLAIMS AND OPENED FIRE WHEN SHE HAD NOT LEFT AFTER TWENTY MINUTES. PARA 7B OF REF DIRECTED THAT PASSAGE NOT BE PRESSED AGAINST OPPOSITION. AN INQUIRY HAS BEEN ORDERED."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_FiredFirst].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[A_FiredFirst].Bool}" Value="True"/>
@@ -310,8 +310,8 @@
 <Setter Property="Text" Value="B. NO REPLACEMENT FOR MAHAN WILL BE PROVIDED."/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
-<Condition Binding="{Binding CampaignVariables[A_MahanJoined].Exists}" Value="True"/>
-<Condition Binding="{Binding CampaignVariables[A_MahanJoined].Bool}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[Mahan_InForce].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[Mahan_InForce].Bool}" Value="True"/>
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="B. MAHAN WILL OPERATE UNDER YOUR ORDERS. FORWARD RESULTS OF SHAKEDOWN THROUGH THIS COMMAND."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>
