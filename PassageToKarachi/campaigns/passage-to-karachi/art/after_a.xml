@@ -23,16 +23,16 @@
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="LOSS OF MAHAN NIGHT OF 16 OCT IS CONFIRMED. FRENCH SHIPS AND AIRCRAFT ARE CONTINUING SEARCH FOR SURVIVORS, WHO WILL BE LANDED AT DJIBOUTI. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS CANCELLED. POSITION OF THE WRECK WILL BE TREATED AS SECRET."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="2. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
-<Setter Property="Text" Value="SANTA BARBARA DID NOT COMPLETE PASSAGE AND HAS BEEN ORDERED BACK TO SUEZ. MISSILES AND EQUIPMENT ABOARD HER WILL NOT BE AVAILABLE TO YOU."/>
+<Setter Property="Text" Value="SANTA BARBARA DID NOT COMPLETE PASSAGE AND HAS BEEN ORDERED BACK TO SUEZ. NEW MISSILES AND EQUIPMENT ABOARD HER WILL NOT BE AVAILABLE TO YOU. USNS KILAUEA WILL MEET YOU 21 OCT IN HER PLACE."/>
 <Style.Triggers>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_LateUnlocked].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[A_LateUnlocked].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="SANTA BARBARA COMPLETED PASSAGE WITH HER CARGO AND TECHNICAL TEAM AND IS ESTIMATED TO MEET YOU 19 OCT."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SANTA BARBARA COMPLETED PASSAGE WITH HER CARGO AND TECHNICAL TEAM AND IS ESTIMATED TO MEET YOU 19 OCT. SHE WILL REARM YOUR UNITS 21 OCT."/></MultiDataTrigger>
 <MultiDataTrigger><MultiDataTrigger.Conditions>
 <Condition Binding="{Binding CampaignVariables[A_FreighterSunk].Exists}" Value="True"/>
 <Condition Binding="{Binding CampaignVariables[A_FreighterSunk].Bool}" Value="True"/>
-</MultiDataTrigger.Conditions><Setter Property="Text" Value="SANTA BARBARA WAS SUNK NIGHT OF 16 OCT WITH HER CARGO. SEARCH FOR HER CREW AND FOR THE NAVSEA TECHNICAL TEAM IS CONTINUING. MISSILES AND EQUIPMENT ABOARD HER CANNOT BE REPLACED IN TIME TO BE OF USE TO YOU."/></MultiDataTrigger>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="SANTA BARBARA WAS SUNK NIGHT OF 16 OCT WITH HER CARGO. SEARCH FOR HER CREW AND FOR THE NAVSEA TECHNICAL TEAM IS CONTINUING. NEW MISSILES AND EQUIPMENT ABOARD HER CANNOT BE REPLACED IN TIME TO BE OF USE TO YOU. USNS KILAUEA WILL MEET YOU 21 OCT IN HER PLACE."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="3. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="THERE IS NO INDICATION THAT MAHAN WAS IDENTIFIED BY PERIM GARRISON. NO FIRE WAS EXCHANGED."/>

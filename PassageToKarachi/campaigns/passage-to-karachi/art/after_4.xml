@@ -4,7 +4,7 @@
 <StackPanel Orientation="Vertical">
 <TextBlock Text="NAVAL MESSAGE" FontFamily="Arial Narrow Bold" FontSize="26" FontWeight="Bold"/>
 <Rectangle HorizontalAlignment="Stretch" Height="1" Fill="Black" Margin="0,4,0,12"/>
-<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="O 211000Z OCT 85"/><LineBreak/><Run Text="FM   COMIDEASTFOR"/><LineBreak/><Run Text="TO   CTG 109.4"/><LineBreak/><Run Text="INFO JCS WASHINGTON DC"/><LineBreak/><Run Text="     USCINCCENT MACDILL AFB FL"/><LineBreak/><Run Text="     CINCPACFLT PEARL HARBOR HI"/><LineBreak/><Run Text="     USNS KILAUEA"/><LineBreak/><Run Text="BT"/><LineBreak/><Run Text="SECRET"/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="O 211000Z OCT 85"/><LineBreak/><Run Text="FM   COMIDEASTFOR"/><LineBreak/><Run Text="TO   CTG 109.4"/><LineBreak/><Run Text="INFO JCS WASHINGTON DC"/><LineBreak/><Run Text="     USCINCCENT MACDILL AFB FL"/><LineBreak/><Run Text="     CINCPACFLT PEARL HARBOR HI"/><LineBreak/><Run Text="BT"/><LineBreak/><Run Text="SECRET"/></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="SUBJ: MV LEVANTO (S)"/><LineBreak/><Run Text="REF:  COMIDEASTFOR 191400Z OCT 85 WHICH DIRECTS PROTECTION OF LEVANTO"/></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="1. (S) "/><Run><Run.Style><Style TargetType="{x:Type Run}">
 <Setter Property="Text" Value="THIS COMMAND HAS NO CONFIRMED REPORT OF PRESENT POSITION OR CONDITION OF LEVANTO."/>
@@ -270,6 +270,13 @@
 </MultiDataTrigger.Conditions><Setter Property="Text" Value="MAHAN IS AMONG SHIPS LOST. SHAKEDOWN OF THE NEW THREAT UPGRADE SYSTEM IS TERMINATED. POSITION OF THE WRECK WILL BE TREATED AS SECRET."/></MultiDataTrigger>
 </Style.Triggers></Style></Run.Style></Run></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="5. (S) TWO SOVIET DESTROYERS SAILED SOCOTRA THIS MORNING. THEIR DESTINATION IS NOT KNOWN. A SOVIET INTELLIGENCE TRAWLER HAS BEEN SIGHTED NEAR YOUR UNITS. NO FURTHER SHIP WILL SAIL FOR KARACHI BEFORE END OF MONTH."/></TextBlock>
-<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="6. (S) FOR CTG 109.4:"/><LineBreak/><Run Text="A. REARM FROM USNS KILAUEA AND COMPLETE SUCH REPAIRS AS CAN BE MADE AT SEA."/><LineBreak/><Run Text="B. KILAUEA WILL DEPART ON COMPLETION. NO FURTHER REARMING IS EXPECTED BEFORE END OF MONTH."/><LineBreak/><Run Text="C. PREPARE TO PROCEED TO PATROL AREA OFF MASIRAH. FURTHER ORDERS WILL BE ISSUED BY SEPARATE MESSAGE."/></TextBlock>
+<TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="6. (S) FOR CTG 109.4:"/><LineBreak/><Run><Run.Style><Style TargetType="{x:Type Run}">
+<Setter Property="Text" Value="A. REARM FROM USNS KILAUEA AND COMPLETE SUCH REPAIRS AS CAN BE MADE AT SEA."/>
+<Style.Triggers>
+<MultiDataTrigger><MultiDataTrigger.Conditions>
+<Condition Binding="{Binding CampaignVariables[A_LateUnlocked].Exists}" Value="True"/>
+<Condition Binding="{Binding CampaignVariables[A_LateUnlocked].Bool}" Value="True"/>
+</MultiDataTrigger.Conditions><Setter Property="Text" Value="A. REARM FROM USS SANTA BARBARA AND COMPLETE SUCH REPAIRS AS CAN BE MADE AT SEA."/></MultiDataTrigger>
+</Style.Triggers></Style></Run.Style></Run><LineBreak/><Run Text="B. AMMUNITION SHIP WILL DEPART ON COMPLETION. NO FURTHER REARMING IS EXPECTED BEFORE END OF MONTH."/><LineBreak/><Run Text="C. PREPARE TO PROCEED TO PATROL AREA OFF MASIRAH. FURTHER ORDERS WILL BE ISSUED BY SEPARATE MESSAGE."/></TextBlock>
 <TextBlock TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,14"><Run Text="DECL OADR"/><LineBreak/><Run Text="BT"/></TextBlock>
 </StackPanel></Border></ScrollViewer>
